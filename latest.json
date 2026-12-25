@@ -1,6 +1,6 @@
 {
     "meta":  {
-                 "title":  "最新 30 条（3D打印 \u0026 AI 网络收藏夹）",
+                 "title":  "最新 30 条精选（12月AI + 最新3D打印）",
                  "count":  30,
                  "sort_order":  "newest_first (douyin_id_desc)",
                  "updated_at":  "2026-12-25",
@@ -10,302 +10,302 @@
                   {
                       "id":  "7723112402123803946",
                       "kind":  "视频",
-                      "group":  "ai-image-video",
+                      "group":  "ai-dec-2026",
+                      "subtopic":  "生图/视频",
                       "title":  "【试炼之塔】第2集（Libtv/可灵45Preview制作）",
                       "author":  "DL_狄凌",
                       "url":  "https://www.douyin.com/video/7723112402123803946",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-25"
                   },
                   {
                       "id":  "7722865007989378345",
                       "kind":  "视频",
-                      "group":  "ai-content-showcase",
+                      "group":  "ai-dec-2026",
+                      "subtopic":  "AI成片",
                       "title":  "GPT做木偶静止系效果",
                       "author":  "旧九",
                       "url":  "https://www.douyin.com/video/7722865007989378345",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-24"
                   },
                   {
                       "id":  "7722786336629194489",
                       "kind":  "图文",
                       "group":  "ai-3d-crossover",
+                      "subtopic":  "",
                       "title":  "有了GPT的3D打印要起飞啦（codex/astra6.3/3d打印/gpt6.3）",
                       "author":  "公共艺术3d印刻视界",
                       "url":  "https://www.douyin.com/note/7722786336629194489",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-24"
                   },
                   {
                       "id":  "7722690672259534089",
                       "kind":  "视频",
-                      "group":  "ai-workflow-efficiency",
+                      "group":  "ai-dec-2026",
+                      "subtopic":  "工具/提示词",
                       "title":  "如何治好AI味儿",
                       "author":  "YAN（ai赚钱版）",
                       "url":  "https://www.douyin.com/video/7722690672259534089",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-24"
                   },
                   {
                       "id":  "7722448227819179290",
                       "kind":  "视频",
-                      "group":  "ai-agents-coding",
+                      "group":  "ai-dec-2026",
+                      "subtopic":  "Agent/编程",
                       "title":  "Muse超简单注册（Muse/Codex/ChatGPT）",
                       "author":  "我只是困了",
                       "url":  "https://www.douyin.com/video/7722448227819179290",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-23"
                   },
                   {
                       "id":  "7722358295596781155",
                       "kind":  "视频",
                       "group":  "ai-3d-crossover",
+                      "subtopic":  "",
                       "title":  "一两天的工作量只需要几十分钟（3d模型制作/GPT6.3/creo/3D建模）",
                       "author":  "金艺设计",
                       "url":  "https://www.douyin.com/video/7722358295596781155",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-23"
                   },
                   {
                       "id":  "7721943681342785273",
                       "kind":  "图文",
                       "group":  "ai-3d-crossover",
+                      "subtopic":  "",
                       "title":  "天才建模师要陨落了（GPT/二次元建模/知更鸟）",
                       "author":  "骇客鸭鸭NO.7",
                       "url":  "https://www.douyin.com/note/7721943681342785273",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-22"
                   },
                   {
                       "id":  "7720269422753745627",
                       "kind":  "图文",
-                      "group":  "ai-image-video",
+                      "group":  "ai-dec-2026",
+                      "subtopic":  "生图/视频",
                       "title":  "Muse无限生视频AIGC福利",
                       "author":  "Z待秋",
                       "url":  "https://www.douyin.com/note/7720269422753745627",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-17"
                   },
                   {
                       "id":  "7719501797891484026",
                       "kind":  "视频",
-                      "group":  "ai-image-video",
+                      "group":  "ai-dec-2026",
+                      "subtopic":  "生图/视频",
                       "title":  "甲贺忍蛙VS喷火龙（Seko制作）",
                       "author":  "时命AIGC",
                       "url":  "https://www.douyin.com/video/7719501797891484026",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-15"
                   },
                   {
                       "id":  "7719397371150454031",
                       "kind":  "视频",
                       "group":  "3d-generators-tools",
+                      "subtopic":  "",
                       "title":  "免费开源影子灯生成器（跨境爆品开源工具）",
                       "author":  "墨方造物",
                       "url":  "https://www.douyin.com/video/7719397371150454031",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-15"
                   },
                   {
                       "id":  "7719219456831982911",
                       "kind":  "视频",
-                      "group":  "ai-agents-coding",
+                      "group":  "ai-dec-2026",
+                      "subtopic":  "Agent/编程",
                       "title":  "《人外魔境新宿决战》24分钟完整版（Antigravity+Gemini4+NeoWoW等工具账单复盘）",
                       "author":  "咕咕嘎嘎的大绅士",
                       "url":  "https://www.douyin.com/video/7719219456831982911",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-15"
                   },
                   {
                       "id":  "7719212410111790370",
                       "kind":  "视频",
-                      "group":  "ai-agents-coding",
+                      "group":  "ai-dec-2026",
+                      "subtopic":  "Agent/编程",
                       "title":  "用谷歌Nano Banana 3免费全自动批量生图（Google Flow + Flow Art Skill）",
                       "author":  "AI大头兵",
                       "url":  "https://www.douyin.com/video/7719212410111790370",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-15"
                   },
                   {
                       "id":  "7718798211812670437",
                       "kind":  "视频",
                       "group":  "ai-3d-crossover",
+                      "subtopic":  "",
                       "title":  "Astra6.3一句话做完了两款手办（Blender建模提示词）",
                       "author":  "张大山l",
                       "url":  "https://www.douyin.com/video/7718798211812670437",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-13"
                   },
                   {
                       "id":  "7718788742404733938",
                       "kind":  "视频",
-                      "group":  "ai-content-showcase",
+                      "group":  "ai-dec-2026",
+                      "subtopic":  "AI成片",
                       "title":  "Shotlab GPT6.3Astra生成圣心大教堂",
                       "author":  "辉夜酱",
                       "url":  "https://www.douyin.com/video/7718788742404733938",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-13"
                   },
                   {
                       "id":  "7718284969224048374",
                       "kind":  "视频",
                       "group":  "3d-process-slicing",
+                      "subtopic":  "",
                       "title":  "圣诞老人多机并行打印记录（Bambu H2C/H2S/P2S，7.72kg耗材明细）",
                       "author":  "荣荣爱3D",
                       "url":  "https://www.douyin.com/video/7718284969224048374",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-12"
                   },
                   {
                       "id":  "7717878284599466600",
                       "kind":  "视频",
                       "group":  "3d-modeling-works",
+                      "subtopic":  "",
                       "title":  "3D打印纸箱封口 自己做个收纳箱（MW作者Holzwurm）",
                       "author":  "大浪3D打印社",
                       "url":  "https://www.douyin.com/video/7717878284599466600",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-11"
                   },
                   {
                       "id":  "7717302883313585451",
                       "kind":  "视频",
-                      "group":  "ai-agents-coding",
+                      "group":  "ai-dec-2026",
+                      "subtopic":  "Agent/编程",
                       "title":  "稳用顶级AI-我搭了个三体系统（AFangTeam/TriBody-Agents，Claude/Antigravity/Codex）",
                       "author":  "阿方EricFang",
                       "url":  "https://www.douyin.com/video/7717302883313585451",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-09"
                   },
                   {
                       "id":  "7717177167439917539",
                       "kind":  "视频",
-                      "group":  "ai-agents-coding",
+                      "group":  "ai-dec-2026",
+                      "subtopic":  "Agent/编程",
                       "title":  "flow-mcp开源项目接入Google Flow免费调用Nano Banana 3",
                       "author":  "顺之钢业-不锈钢制品",
                       "url":  "https://www.douyin.com/video/7717177167439917539",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-09"
                   },
                   {
                       "id":  "7716964437769155494",
                       "kind":  "视频",
-                      "group":  "ai-agents-coding",
+                      "group":  "ai-dec-2026",
+                      "subtopic":  "Agent/编程",
                       "title":  "App Store/Google Play官方订阅ChatGPT和Antigravity教程",
                       "author":  "叮叮熊的AI实验日记",
                       "url":  "https://www.douyin.com/video/7716964437769155494",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-09"
                   },
                   {
                       "id":  "7716859477361823030",
                       "kind":  "视频",
                       "group":  "3d-modeling-works",
+                      "subtopic":  "",
                       "title":  "难道你不需要一个蓝人的陪伴嘛？（拓竹创意台灯）",
                       "author":  "周可可的精神世界",
                       "url":  "https://www.douyin.com/video/7716859477361823030",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-08"
                   },
                   {
                       "id":  "7716536365558664499",
                       "kind":  "视频",
-                      "group":  "ai-agents-coding",
+                      "group":  "ai-dec-2026",
+                      "subtopic":  "Agent/编程",
                       "title":  "Orca桌面端统一管理Codex、Antigravity、Claude和DeepSeek",
                       "author":  "小孔的Ai奇异点",
                       "url":  "https://www.douyin.com/video/7716536365558664499",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-07"
                   },
                   {
                       "id":  "7716090149565631779",
                       "kind":  "视频",
-                      "group":  "ai-agents-coding",
+                      "group":  "ai-dec-2026",
+                      "subtopic":  "Agent/编程",
                       "title":  "用Antigravity必会3个命令：/btw /swarm Orchestrator",
                       "author":  "阿Lin说AI",
                       "url":  "https://www.douyin.com/video/7716090149565631779",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-06"
                   },
                   {
                       "id":  "7715773167368801563",
                       "kind":  "视频",
-                      "group":  "ai-workflow-efficiency",
+                      "group":  "ai-dec-2026",
+                      "subtopic":  "工具/提示词",
                       "title":  "让网页端Gemini直接操控你的本地文件",
                       "author":  "破刃",
                       "url":  "https://www.douyin.com/video/7715773167368801563",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-05"
                   },
                   {
                       "id":  "7715696236287757595",
                       "kind":  "视频",
-                      "group":  "ai-workflow-efficiency",
+                      "group":  "ai-dec-2026",
+                      "subtopic":  "工具/提示词",
                       "title":  "Gemini Pro会员3个隐藏福利（Colab 200积分/AI Studio $10礼金等）",
                       "author":  "AI道修-木子李",
                       "url":  "https://www.douyin.com/video/7715696236287757595",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-05"
                   },
                   {
                       "id":  "7715390647720883343",
                       "kind":  "视频",
                       "group":  "3d-generators-tools",
+                      "subtopic":  "",
                       "title":  "3D打印人必备的宝藏工具（MW模型 DuttyFrutty）",
                       "author":  "大浪3D打印社",
                       "url":  "https://www.douyin.com/video/7715390647720883343",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-04"
                   },
                   {
                       "id":  "7715055677827321151",
                       "kind":  "视频",
-                      "group":  "ai-agents-coding",
+                      "group":  "ai-dec-2026",
+                      "subtopic":  "Agent/编程",
                       "title":  "用GitHub官方远程MCP让Gemini和Antigravity接力同一项目",
                       "author":  "C-Zero",
                       "url":  "https://www.douyin.com/video/7715055677827321151",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-03"
                   },
                   {
                       "id":  "7715021259868500345",
                       "kind":  "视频",
                       "group":  "3d-modeling-works",
+                      "subtopic":  "",
                       "title":  "挑战DIY小玩具100天（87/100）圣诞礼盒",
                       "author":  "Zeroco Studio",
                       "url":  "https://www.douyin.com/video/7715021259868500345",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-03"
                   },
                   {
                       "id":  "7714899233110871332",
                       "kind":  "视频",
-                      "group":  "ai-image-video",
+                      "group":  "ai-dec-2026",
+                      "subtopic":  "生图/视频",
                       "title":  "Seedance 2.5在AI摄影棚手搓地球",
                       "author":  "星球研究所",
                       "url":  "https://www.douyin.com/video/7714899233110871332",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-12-03"
                   },
                   {
                       "id":  "7713913278687451306",
                       "kind":  "视频",
                       "group":  "ai-3d-crossover",
+                      "subtopic":  "",
                       "title":  "AI模型优化邪修技巧经验总结（AI生成3D模型后处理/3D打印）",
                       "author":  "AI Token",
                       "url":  "https://www.douyin.com/video/7713913278687451306",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-11-30"
                   },
                   {
                       "id":  "7713750791416447123",
                       "kind":  "视频",
-                      "group":  "ai-agents-coding",
+                      "group":  "ai-oct-nov-2026",
+                      "subtopic":  "Agent/编程",
                       "title":  "哈基米桌面端控制电脑干活（谷歌反重力）",
                       "author":  "来野疯狂的易天",
                       "url":  "https://www.douyin.com/video/7713750791416447123",
-                      "source":  "收藏·视频/图文",
-                      "era":  "2026 近期"
+                      "pub_date":  "2026-11-30"
                   }
               ]
 }

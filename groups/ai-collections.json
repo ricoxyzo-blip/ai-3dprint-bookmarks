@@ -2,7 +2,8 @@
     "meta":  {
                  "group":  "ai-collections",
                  "label":  "精选合集 · AI / 编程 / 开源",
-                 "description":  "系列更新的 AI 工具箱、Codex、GitHub 每周热点、AI 视频教程与科创作品合集（共 17 个）",
+                 "tier":  "main",
+                 "description":  "系列更新的 AI 工具箱、Codex、GitHub 每周热点、AI 视频教程与科创作品合集（17个）",
                  "count":  17,
                  "sort_order":  "newest_first (douyin_id_desc)",
                  "updated_at":  "2026-12-25"
@@ -11,155 +12,172 @@
                   {
                       "id":  "7712366224981624870",
                       "kind":  "合集",
+                      "subtopic":  "",
                       "title":  "可达鸭的AI实验（更新至17集，227.9万播放）",
                       "author":  "系列合集",
                       "url":  "https://www.douyin.com/collection/7712366224981624870/1",
                       "source":  "收藏合集",
-                      "era":  "2026 近期"
+                      "pub_date":  "系列合集"
                   },
                   {
                       "id":  "7668909998377797632",
                       "kind":  "合集",
+                      "subtopic":  "",
                       "title":  "AI再现帝王陵（更新至164集，1.4亿播放）",
                       "author":  "系列合集",
                       "url":  "https://www.douyin.com/collection/7668909998377797632/1",
                       "source":  "收藏合集",
-                      "era":  "2026 中期"
+                      "pub_date":  "系列合集"
                   },
                   {
                       "id":  "7651832084172671010",
                       "kind":  "合集",
+                      "subtopic":  "",
                       "title":  "AI工具箱｜每天一个效率翻倍术（更新至86集，100.5万播放）",
                       "author":  "系列合集",
                       "url":  "https://www.douyin.com/collection/7651832084172671010/1",
                       "source":  "收藏合集",
-                      "era":  "2026 中期"
+                      "pub_date":  "系列合集"
                   },
                   {
                       "id":  "7644359706592413696",
                       "kind":  "合集",
+                      "subtopic":  "",
                       "title":  "小白从0到1学懂AI（更新至80集，754.9万播放）",
                       "author":  "系列合集",
                       "url":  "https://www.douyin.com/collection/7644359706592413696/1",
                       "source":  "收藏合集",
-                      "era":  "2026 早期"
+                      "pub_date":  "系列合集"
                   },
                   {
                       "id":  "7636039031444211766",
                       "kind":  "合集",
+                      "subtopic":  "",
                       "title":  "Codex 新手入门（更新至32集，986.2万播放）",
                       "author":  "系列合集",
                       "url":  "https://www.douyin.com/collection/7636039031444211766/1",
                       "source":  "收藏合集",
-                      "era":  "2026 早期"
+                      "pub_date":  "系列合集"
                   },
                   {
                       "id":  "7633742810000148520",
                       "kind":  "合集",
+                      "subtopic":  "",
                       "title":  "AI工具教学（更新至2集，21.2万播放）",
                       "author":  "系列合集",
                       "url":  "https://www.douyin.com/collection/7633742810000148520/1",
                       "source":  "收藏合集",
-                      "era":  "2026 早期"
+                      "pub_date":  "系列合集"
                   },
                   {
                       "id":  "7632220346888521764",
                       "kind":  "合集",
+                      "subtopic":  "",
                       "title":  "我如何用AI（更新至15集，426.8万播放）",
                       "author":  "系列合集",
                       "url":  "https://www.douyin.com/collection/7632220346888521764/1",
                       "source":  "收藏合集",
-                      "era":  "2026 早期"
+                      "pub_date":  "系列合集"
                   },
                   {
                       "id":  "7615224632023255074",
                       "kind":  "合集",
+                      "subtopic":  "",
                       "title":  "别让 AI 觉得你是笨蛋（更新至5集，26.6万播放）",
                       "author":  "系列合集",
                       "url":  "https://www.douyin.com/collection/7615224632023255074/1",
                       "source":  "收藏合集",
-                      "era":  "2026 早期"
+                      "pub_date":  "系列合集"
                   },
                   {
                       "id":  "7604472141773277219",
                       "kind":  "合集",
+                      "subtopic":  "",
                       "title":  "AI视频教程（更新至72集，2854.6万播放）",
                       "author":  "系列合集",
                       "url":  "https://www.douyin.com/collection/7604472141773277219/1",
                       "source":  "收藏合集",
-                      "era":  "2026 早期"
+                      "pub_date":  "系列合集"
                   },
                   {
                       "id":  "7595174416255584307",
                       "kind":  "合集",
+                      "subtopic":  "",
                       "title":  "AI酱的AI神器大宝库（更新至57集，154.7万播放）",
                       "author":  "系列合集",
                       "url":  "https://www.douyin.com/collection/7595174416255584307/1",
                       "source":  "收藏合集",
-                      "era":  "2025"
+                      "pub_date":  "系列合集"
                   },
                   {
                       "id":  "7594677902352844826",
                       "kind":  "合集",
+                      "subtopic":  "",
                       "title":  "AI赛道全攻略：一条视频学会一个AI赛道（更新至34集，567.7万播放）",
                       "author":  "系列合集",
                       "url":  "https://www.douyin.com/collection/7594677902352844826/1",
                       "source":  "收藏合集",
-                      "era":  "2025"
+                      "pub_date":  "系列合集"
                   },
                   {
                       "id":  "7574432070844287027",
                       "kind":  "合集",
+                      "subtopic":  "",
                       "title":  "AI干货（更新至23集，1355.1万播放）",
                       "author":  "系列合集",
                       "url":  "https://www.douyin.com/collection/7574432070844287027/1",
                       "source":  "收藏合集",
-                      "era":  "2025"
+                      "pub_date":  "系列合集"
                   },
                   {
                       "id":  "7551985500265924648",
                       "kind":  "合集",
+                      "subtopic":  "",
                       "title":  "AI造梦机（更新至20集，440.4万播放）",
                       "author":  "系列合集",
                       "url":  "https://www.douyin.com/collection/7551985500265924648/1",
                       "source":  "收藏合集",
-                      "era":  "2025"
+                      "pub_date":  "系列合集"
                   },
                   {
                       "id":  "7513123257503975475",
                       "kind":  "合集",
+                      "subtopic":  "",
                       "title":  "科创作品（更新至351集，515.8万播放）",
                       "author":  "系列合集",
                       "url":  "https://www.douyin.com/collection/7513123257503975475/1",
                       "source":  "收藏合集",
-                      "era":  "2025"
+                      "pub_date":  "系列合集"
                   },
                   {
                       "id":  "7484422232874977307",
                       "kind":  "合集",
+                      "subtopic":  "",
                       "title":  "AI喂饭教程（更新至93集，6641.7万播放）",
                       "author":  "系列合集",
                       "url":  "https://www.douyin.com/collection/7484422232874977307/1",
                       "source":  "收藏合集",
-                      "era":  "2025"
+                      "pub_date":  "系列合集"
                   },
                   {
                       "id":  "7470723772929017871",
                       "kind":  "合集",
+                      "subtopic":  "",
                       "title":  "设计\u0026AI\u0026技术使用方法（更新至14集，1617.9万播放）",
                       "author":  "系列合集",
                       "url":  "https://www.douyin.com/collection/7470723772929017871/1",
                       "source":  "收藏合集",
-                      "era":  "2025"
+                      "pub_date":  "系列合集"
                   },
                   {
                       "id":  "7315707654188304399",
                       "kind":  "合集",
+                      "subtopic":  "",
                       "title":  "GitHub 每周热点汇总（更新至115集，1378.3万播放）",
                       "author":  "系列合集",
                       "url":  "https://www.douyin.com/collection/7315707654188304399/1",
                       "source":  "收藏合集",
-                      "era":  "2023–2024 旧收藏"
+                      "pub_date":  "系列合集"
                   }
               ]
 }

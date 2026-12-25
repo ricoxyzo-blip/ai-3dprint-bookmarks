@@ -1,26 +1,26 @@
-# 3D打印 & AI 网络收藏夹 (Public Read-Only Bookmarks)
+# 3D打印 & AI 网络收藏夹 (Curated Public Bookmarks)
 
-> Categorized, deduplicated, newest-first collection of 485 Douyin videos, notes, and series collections focused on 3D printing, CAD/3D modeling, AI Agents/Skills/MCP/VibeCoding, AI workflows, and AIGC. No login required.
+> Curated policy: AI items strictly 2026-10 onward (2026-12 prioritized first); 3D printing, CAD/modeling, generators, slicing, and AI+3D crossover kept across ALL eras; plus 26 series collections. Main curated count: 233. Older AI (<= 2026-09, 252 items) is isolated in an optional archive slice.
 
 ## Recommended Entrypoints for AI Models
-- [Latest 30 items (Markdown)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/latest.md) | [JSON](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/latest.json): Quick slice of the 30 newest items across all groups.
-- [Full JSON dataset](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/favorites.json): Structured JSON with `meta`, `groups[]`, and `items[]` (`id`, `kind`, `group`, `title`, `author`, `url`, `source`, `era`), sorted newest-first.
-- [Full Markdown catalog](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/favorites.md): All 485 entries grouped into 10 categories, newest-first.
-- [Interactive Web Reader](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/): Browser view with search, category filtering, and a Latest-30 view (`?group=latest`).
+- [Latest 30 curated (Markdown)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/latest.md) | [JSON](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/latest.json): Top 30 newest curated items with exact publish dates.
+- [Curated Main Catalog (Markdown)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/favorites.md): All 233 curated entries grouped by priority, newest first.
+- [Full JSON dataset](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/favorites.json): Includes `tier: 'main' | 'archive'`, exact `pub_date` (YYYY-MM-DD), `subtopic`, `group`, `title`, `author`, `url`.
+- [Interactive Web Reader](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/): Zero-login web UI (defaults to curated main view; archive accessible separately).
 
-## Category Slices (fetch only what you need)
-- [AI + 3D 跨界建模与打印 (28)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-3d-crossover.md) | [JSON](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-3d-crossover.json): GPT/Gemini/Claude/Astra/Codex 驱动 Blender/SW/Creo/SU/ZBrush、BlenderMCP、AI 生成 3D 优化与世界模型
-- [3D打印 · 切片工艺与参数 (29)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/3d-process-slicing.md) | [JSON](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/3d-process-slicing.json): 支撑、桥接、悬垂、Z缝、表面光滑、木纹/钻石纹、TPU/PETG、收缩补偿、层高、G-code 与批量排版
-- [3D打印 · 生成器与效率工具 (20)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/3d-generators-tools.md) | [JSON](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/3d-generators-tools.json): 影子灯/收纳盒/干燥盒/拼图/地图生成器、自动摆盘、拓竹助手、Lumina 叠色、BumpMesh 与离线工具
-- [3D打印 · 建模教程与结构作品 (69)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/3d-modeling-works.md) | [JSON](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/3d-modeling-works.json): Fusion360/Shapr3D/Blender 建模、卡扣/铰链/齿轮/结构件、实用收纳、创意玩具、模型图纸与开源机械
-- [AI · Agent / Skill / MCP / VibeCoding (126)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-agents-coding.md) | [JSON](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-agents-coding.json): Antigravity、Codex、Claude Code、Grok Bot、Skills Hub、MCP、Orca、GitHub 开源、Obsidian+AI 与硬件联动
-- [AI · 通用工具、提示词与效率工作流 (78)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-workflow-efficiency.md) | [JSON](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-workflow-efficiency.json): 提示词心法、去 AI 味、Coze 扣子、数据抓取 Crawl4AI/Firecrawl、自媒体选题/剪辑/运营、大模型评测与订阅
-- [AI · 生图、生视频与导演控镜 (78)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-image-video.md) | [JSON](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-image-video.json): Nano Banana、即梦/Octo、可灵、Seedance、Seedream、Veo、Midjourney、LibTV、运镜/分镜/资产库/声音与调色
-- [AI · 创意短片、二创与科普案例 (31)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-content-showcase.md) | [JSON](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-content-showcase.json): Vibe 知识大赏、历史人文科普、动漫二创、AI 短剧、搞笑小剧场与商业广告视觉成片
-- [精选合集 · 3D打印与建模 (9)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/3d-collections.md) | [JSON](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/3d-collections.json): 系列更新的 3D打印图纸、创意分享、AI 建模与 Fusion360 教学合集（共 9 个）
-- [精选合集 · AI / 编程 / 开源 (17)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-collections.md) | [JSON](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-collections.json): 系列更新的 AI 工具箱、Codex、GitHub 每周热点、AI 视频教程与科创作品合集（共 17 个）
+## Curated Main Slices (recommended)
+- [12月 AI 先看（置顶） (18)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-dec-2026.md) | [JSON](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-dec-2026.json): 2026年12月最新发布的 AI / Agent / AIGC 内容，优先阅读
+- [10–11月 AI 值得看 (43)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-oct-nov-2026.md) | [JSON](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-oct-nov-2026.json): 2026年10月–11月仍有参考价值的 AI / Agent / 编程 / AIGC 内容
+- [AI + 3D 跨界建模与打印 (28)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-3d-crossover.md) | [JSON](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-3d-crossover.json): GPT/Gemini/Claude/Astra/Codex 驱动 Blender/SW/Creo/SU/ZBrush、BlenderMCP 与世界模型（全时段保留）
+- [3D打印 · 切片工艺与参数 (29)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/3d-process-slicing.md) | [JSON](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/3d-process-slicing.json): 支撑、桥接、悬垂、Z缝、表面光滑、木纹/钻石纹、TPU/PETG、收缩补偿与层高（全时段保留）
+- [3D打印 · 生成器与效率工具 (20)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/3d-generators-tools.md) | [JSON](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/3d-generators-tools.json): 影子灯/收纳盒/干燥盒/拼图/地图生成器、自动摆盘、拓竹助手、Lumina 叠色与 BumpMesh（全时段保留）
+- [3D打印 · 建模教程与结构作品 (69)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/3d-modeling-works.md) | [JSON](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/3d-modeling-works.json): Fusion360/Shapr3D/Blender 建模、卡扣/铰链/齿轮、实用收纳、创意玩具与模型图纸（全时段保留）
+- [精选合集 · 3D打印与建模 (9)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/3d-collections.md) | [JSON](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/3d-collections.json): 系列更新的 3D打印图纸、创意分享、AI 建模与 Fusion360 教学合集（9个）
+- [精选合集 · AI / 编程 / 开源 (17)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-collections.md) | [JSON](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-collections.json): 系列更新的 AI 工具箱、Codex、GitHub 每周热点、AI 视频教程与科创作品合集（17个）
+
+## Optional Archive (usually skip)
+- [归档 · 旧 AI（2026-09及以前） (252)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-archive-old.md) | [JSON](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-archive-old.json): 2026年9月及更早的纯 AI 内容（已从默认主视图隐藏，仅保留归档备查）
 
 ## Notes
 - Updated: 2026-12-25
-- Ordering: Strictly newest-first (Douyin 64-bit snowflake ID descending).
-- Coverage: Includes 26 series collections, 9 items from the legacy '技能' folder, 420 items from recent favorites, and 30 earlier keyword-recovered items.
+- Publish dates decoded directly from Douyin 64-bit snowflake IDs (`id >> 32` Unix epoch).

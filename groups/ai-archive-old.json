@@ -1,0 +1,2533 @@
+{
+    "meta":  {
+                 "group":  "ai-archive-old",
+                 "label":  "归档 · 旧 AI（2026-09及以前）",
+                 "tier":  "archive",
+                 "description":  "2026年9月及更早的纯 AI 内容（已从默认主视图隐藏，仅保留归档备查）",
+                 "count":  252,
+                 "sort_order":  "newest_first (douyin_id_desc)",
+                 "updated_at":  "2026-12-25"
+             },
+    "items":  [
+                  {
+                      "id":  "7691200270826968393",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "赛博螺蛳粉2.0创作思路分享",
+                      "author":  "零曦AIGC",
+                      "url":  "https://www.douyin.com/video/7691200270826968393",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-09-30"
+                  },
+                  {
+                      "id":  "7690344836800913785",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "Vibe知识大赏｜《运气的形状》（Claude5.5/Opus5.5）",
+                      "author":  "Iwanau",
+                      "url":  "https://www.douyin.com/video/7690344836800913785",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-09-28"
+                  },
+                  {
+                      "id":  "7687902935602171136",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "历史人物AI视频（sekoai）",
+                      "author":  "小武",
+                      "url":  "https://www.douyin.com/video/7687902935602171136",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-09-21"
+                  },
+                  {
+                      "id":  "7685738102660353320",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "M3E Canvas开源浏览器原型工具 + AI写代码",
+                      "author":  "马丁老师",
+                      "url":  "https://www.douyin.com/video/7685738102660353320",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-09-15"
+                  },
+                  {
+                      "id":  "7682706178041095003",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "生成闪光卡的VibeCoding Skill",
+                      "author":  "企鹅加德",
+                      "url":  "https://www.douyin.com/video/7682706178041095003",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-09-07"
+                  },
+                  {
+                      "id":  "7681932421331291401",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "AI视频运镜最新解决方案（即梦AI/一镜到底）",
+                      "author":  "高新",
+                      "url":  "https://www.douyin.com/video/7681932421331291401",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-09-05"
+                  },
+                  {
+                      "id":  "7680552259440102694",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "历史补档（用AI打开人文新视界）",
+                      "author":  "火土唠历史",
+                      "url":  "https://www.douyin.com/video/7680552259440102694",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-09-01"
+                  },
+                  {
+                      "id":  "7680212004746325745",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Skills Hub工作台：管理本机所有Agent的Skill",
+                      "author":  "刘斌讲AI落地",
+                      "url":  "https://www.douyin.com/video/7680212004746325745",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-08-31"
+                  },
+                  {
+                      "id":  "7678811405918784794",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "AI动画哈基米与功夫熊",
+                      "author":  "小福瑞",
+                      "url":  "https://www.douyin.com/video/7678811405918784794",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-08-28"
+                  },
+                  {
+                      "id":  "7678722390507985573",
+                      "kind":  "图文",
+                      "subtopic":  "AI成片",
+                      "title":  "MJ提示词分享｜曹操",
+                      "author":  "柯恩",
+                      "url":  "https://www.douyin.com/note/7678722390507985573",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-08-27"
+                  },
+                  {
+                      "id":  "7678649868499373350",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "用AI穿梭名画的镜头控制教程",
+                      "author":  "VibePaper",
+                      "url":  "https://www.douyin.com/video/7678649868499373350",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-08-27"
+                  },
+                  {
+                      "id":  "7677460225008527359",
+                      "kind":  "图文",
+                      "subtopic":  "生图/视频",
+                      "title":  "别再堆提示词了，试试用情绪版控制画风（水浒传制作过程）",
+                      "author":  "木辛",
+                      "url":  "https://www.douyin.com/note/7677460225008527359",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-08-24"
+                  },
+                  {
+                      "id":  "7676347093463880548",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "怎么蒸馏经验并封装成自己的Skill",
+                      "author":  "在学习的小A",
+                      "url":  "https://www.douyin.com/video/7676347093463880548",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-08-21"
+                  },
+                  {
+                      "id":  "7676127328488918326",
+                      "kind":  "图文",
+                      "subtopic":  "工具/提示词",
+                      "title":  "3个方向去掉AI写稿的“机器味”",
+                      "author":  "ICE AI Studio",
+                      "url":  "https://www.douyin.com/note/7676127328488918326",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-08-20"
+                  },
+                  {
+                      "id":  "7676019007069780815",
+                      "kind":  "图文",
+                      "subtopic":  "工具/提示词",
+                      "title":  "26年最值得收藏的AI提示词之一",
+                      "author":  "霖贝塔AI日记",
+                      "url":  "https://www.douyin.com/note/7676019007069780815",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-08-20"
+                  },
+                  {
+                      "id":  "7675177486321224960",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "霍去病（用AI打开100部人文经典）",
+                      "author":  "火土唠历史",
+                      "url":  "https://www.douyin.com/video/7675177486321224960",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-08-18"
+                  },
+                  {
+                      "id":  "7674669978670433189",
+                      "kind":  "图文",
+                      "subtopic":  "生图/视频",
+                      "title":  "用Midjourney搭风格：奥德赛+酸性艺术",
+                      "author":  "ERIC LEE",
+                      "url":  "https://www.douyin.com/note/7674669978670433189",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-08-17"
+                  },
+                  {
+                      "id":  "7674663724061315706",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "职场向上管理“焚决”（seko）",
+                      "author":  "老头们的快乐生活",
+                      "url":  "https://www.douyin.com/video/7674663724061315706",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-08-17"
+                  },
+                  {
+                      "id":  "7674590587827805651",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "蒸馏一本书变成Skill是什么现象",
+                      "author":  "在学习的小A",
+                      "url":  "https://www.douyin.com/video/7674590587827805651",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-08-16"
+                  },
+                  {
+                      "id":  "7673605699619802419",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "《非妖哉》第二集（即梦AI）",
+                      "author":  "不吃榨菜AIGC",
+                      "url":  "https://www.douyin.com/video/7673605699619802419",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-08-14"
+                  },
+                  {
+                      "id":  "7672833703168478479",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "AI写的文章一眼假？一键去除AI味儿",
+                      "author":  "AI拾天",
+                      "url":  "https://www.douyin.com/video/7672833703168478479",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-08-12"
+                  },
+                  {
+                      "id":  "7672653917381387770",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "用Codex制作从IP设计到配图的Skill",
+                      "author":  "会飞的内森",
+                      "url":  "https://www.douyin.com/video/7672653917381387770",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-08-11"
+                  },
+                  {
+                      "id":  "7668322243231835834",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "用Codex一键把照片变成可爱贴纸Skill",
+                      "author":  "会飞的内森",
+                      "url":  "https://www.douyin.com/video/7668322243231835834",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-30"
+                  },
+                  {
+                      "id":  "7668271556358966569",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "崖畔苍松守望仙阙（可灵AI/LibTV）",
+                      "author":  "栖光",
+                      "url":  "https://www.douyin.com/video/7668271556358966569",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-30"
+                  },
+                  {
+                      "id":  "7667811567723764198",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "VibeCoding全平台快速收录与回看方案",
+                      "author":  "我的小甜豆呢",
+                      "url":  "https://www.douyin.com/video/7667811567723764198",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-29"
+                  },
+                  {
+                      "id":  "7666786842477399332",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "AI视频工作流：直接剪出完整视频",
+                      "author":  "黄白",
+                      "url":  "https://www.douyin.com/video/7666786842477399332",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-26"
+                  },
+                  {
+                      "id":  "7665320554261613234",
+                      "kind":  "图文",
+                      "subtopic":  "Agent/编程",
+                      "title":  "用Codex做的「电影感」AI Skill",
+                      "author":  "梵想美学",
+                      "url":  "https://www.douyin.com/note/7665320554261613234",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-22"
+                  },
+                  {
+                      "id":  "7665312547263827238",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "AI奔跑提示词教学｜像导演一样设计运动镜头",
+                      "author":  "方棏木",
+                      "url":  "https://www.douyin.com/video/7665312547263827238",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-22"
+                  },
+                  {
+                      "id":  "7665238142542253353",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "用Codex把拼贴动画做成了Skill",
+                      "author":  "卡卡夫的AI探险",
+                      "url":  "https://www.douyin.com/video/7665238142542253353",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-22"
+                  },
+                  {
+                      "id":  "7664622320027220977",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Crawl4AI（GitHub 67K星，网页秒变Markdown喂给大模型）",
+                      "author":  "AI替你干活",
+                      "url":  "https://www.douyin.com/video/7664622320027220977",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-20"
+                  },
+                  {
+                      "id":  "7664401132593647985",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Codex - 一句话生成纸片动画 Skill 3.0",
+                      "author":  "Lester",
+                      "url":  "https://www.douyin.com/video/7664401132593647985",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-20"
+                  },
+                  {
+                      "id":  "7664250916823895338",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "AI导演拉片：把脑中画面精准表述给模型",
+                      "author":  "大胖的拍摄课",
+                      "url":  "https://www.douyin.com/video/7664250916823895338",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-19"
+                  },
+                  {
+                      "id":  "7664208849854876974",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "AI视频声音设计与情绪控制三层招式",
+                      "author":  "与光同行EDU",
+                      "url":  "https://www.douyin.com/video/7664208849854876974",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-19"
+                  },
+                  {
+                      "id":  "7664048368964097768",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "让我失业的AI团队（Agent/开源/Codex）",
+                      "author":  "碳基生物-阿卡",
+                      "url":  "https://www.douyin.com/video/7664048368964097768",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-19"
+                  },
+                  {
+                      "id":  "7663786216567685603",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "SuperOPC灵感素材库介绍",
+                      "author":  "AI个体指南",
+                      "url":  "https://www.douyin.com/video/7663786216567685603",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-18"
+                  },
+                  {
+                      "id":  "7663500048517170405",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "强到离谱的AI团队（Agent/Codex/Claude/开源）",
+                      "author":  "碳基生物-阿卡",
+                      "url":  "https://www.douyin.com/video/7663500048517170405",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-17"
+                  },
+                  {
+                      "id":  "7663426186063695113",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Codex拆账号Skills工作流",
+                      "author":  "王老师讲学习力",
+                      "url":  "https://www.douyin.com/video/7663426186063695113",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-17"
+                  },
+                  {
+                      "id":  "7663199471609597190",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "Kimi K3（3万亿参数开源模型）发布",
+                      "author":  "Kimi 智能助手",
+                      "url":  "https://www.douyin.com/video/7663199471609597190",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-17"
+                  },
+                  {
+                      "id":  "7663062491164888326",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "一个Skill让设计秒变苹果味（WWDC 17条设计秘籍）",
+                      "author":  "量子位",
+                      "url":  "https://www.douyin.com/video/7663062491164888326",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-16"
+                  },
+                  {
+                      "id":  "7662948818626891043",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Codex两个新特性和一个小技巧",
+                      "author":  "oil欧呦",
+                      "url":  "https://www.douyin.com/video/7662948818626891043",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-16"
+                  },
+                  {
+                      "id":  "7662906225423650094",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Vibe Coding必备的三个宝藏网站",
+                      "author":  "Samaritan",
+                      "url":  "https://www.douyin.com/video/7662906225423650094",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-16"
+                  },
+                  {
+                      "id":  "7661877847627271462",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "Fable5 vs GPT Sol vs Claude 51分钟自主制作VOX风格视频",
+                      "author":  "陈与小金",
+                      "url":  "https://www.douyin.com/video/7661877847627271462",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-13"
+                  },
+                  {
+                      "id":  "7661490331825452614",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Codex自动化剪辑第二期（自动字幕/口播/BGM）",
+                      "author":  "我不是酒鬼",
+                      "url":  "https://www.douyin.com/video/7661490331825452614",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-12"
+                  },
+                  {
+                      "id":  "7661265684823500389",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Codex关掉长会话前记得让它写交接文档",
+                      "author":  "薏米（AI赛博工头）",
+                      "url":  "https://www.douyin.com/video/7661265684823500389",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-11"
+                  },
+                  {
+                      "id":  "7661252394067479871",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "用Claude Code做了Mac音频菜单栏小工具",
+                      "author":  "最近使用",
+                      "url":  "https://www.douyin.com/video/7661252394067479871",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-11"
+                  },
+                  {
+                      "id":  "7661220641538522868",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "LibTV练习作品",
+                      "author":  "丁又丁-AIGC",
+                      "url":  "https://www.douyin.com/video/7661220641538522868",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-11"
+                  },
+                  {
+                      "id":  "7660844602957532450",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Codex小白制作网页最有效的方法三部曲",
+                      "author":  "大白AI",
+                      "url":  "https://www.douyin.com/video/7660844602957532450",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-10"
+                  },
+                  {
+                      "id":  "7660504485794402472",
+                      "kind":  "图文",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Codex收尾习惯一定养成",
+                      "author":  "元凯| Oliver",
+                      "url":  "https://www.douyin.com/note/7660504485794402472",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-09"
+                  },
+                  {
+                      "id":  "7660454424338921061",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "一条封神的效率AI提示词",
+                      "author":  "留白 AI",
+                      "url":  "https://www.douyin.com/video/7660454424338921061",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-09"
+                  },
+                  {
+                      "id":  "7660178465697664290",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "用Codex+Stitch轻松做出好看的前端效果",
+                      "author":  "FredTalk",
+                      "url":  "https://www.douyin.com/video/7660178465697664290",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-08"
+                  },
+                  {
+                      "id":  "7659964612570057082",
+                      "kind":  "图文",
+                      "subtopic":  "Agent/编程",
+                      "title":  "不要把VibeCoding光光地发出去（安全提示）",
+                      "author":  "机器坏人（AI版）",
+                      "url":  "https://www.douyin.com/note/7659964612570057082",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-08"
+                  },
+                  {
+                      "id":  "7659740881150414080",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "用“场面调度图”大幅提升AI视频可控性",
+                      "author":  "刺猬星球super-i",
+                      "url":  "https://www.douyin.com/video/7659740881150414080",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-07"
+                  },
+                  {
+                      "id":  "7659313340270923008",
+                      "kind":  "图文",
+                      "subtopic":  "工具/提示词",
+                      "title":  "每次跟AI聊完天记得问的2个问题（Claude/Sam Altman）",
+                      "author":  "数字生命卡兹克",
+                      "url":  "https://www.douyin.com/note/7659313340270923008",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-06"
+                  },
+                  {
+                      "id":  "7659295544153492774",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "开源Seedance2导演Skill，写出专业提示词",
+                      "author":  "赛博小凡",
+                      "url":  "https://www.douyin.com/video/7659295544153492774",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-06"
+                  },
+                  {
+                      "id":  "7659265568536562959",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "一张故事长图直接喂给AI视频模型新玩法",
+                      "author":  "ANUO",
+                      "url":  "https://www.douyin.com/video/7659265568536562959",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-06"
+                  },
+                  {
+                      "id":  "7659030942165624995",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "纯用AI创造免费Mac效率神器（VibeCoding）",
+                      "author":  "土豆浪浪",
+                      "url":  "https://www.douyin.com/video/7659030942165624995",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-05"
+                  },
+                  {
+                      "id":  "7658567098902280369",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "firecrawl免API调用零代码抓取数据",
+                      "author":  "二次螈Ai",
+                      "url":  "https://www.douyin.com/video/7658567098902280369",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-04"
+                  },
+                  {
+                      "id":  "7658301632119049512",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "用Codex Vibe Coding做产品翻车的根本原因复盘",
+                      "author":  "阿蓝蓝",
+                      "url":  "https://www.douyin.com/video/7658301632119049512",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-03"
+                  },
+                  {
+                      "id":  "7658298250709044516",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "普通人都在Vibe Coding啥（第二期：笔记软件/法律AI平台）",
+                      "author":  "珍妮丁丁说",
+                      "url":  "https://www.douyin.com/video/7658298250709044516",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-03"
+                  },
+                  {
+                      "id":  "7658256289386089738",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "一个Codex开源插件让创意100%落地",
+                      "author":  "AI科技视野",
+                      "url":  "https://www.douyin.com/video/7658256289386089738",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-03"
+                  },
+                  {
+                      "id":  "7658183380890127616",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "用TRAE做了个AI婚礼全流程对接系统",
+                      "author":  "福仔的AI脑洞",
+                      "url":  "https://www.douyin.com/video/7658183380890127616",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-03"
+                  },
+                  {
+                      "id":  "7657915706993855770",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Open design设计应用推荐（Figma到UI/UX原型）",
+                      "author":  "哈工大AI 工程师 Peter",
+                      "url":  "https://www.douyin.com/video/7657915706993855770",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-02"
+                  },
+                  {
+                      "id":  "7657524389813947674",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "0基础教学：AI短剧“资产库”搭建方法",
+                      "author":  "刺猬星球super-i",
+                      "url":  "https://www.douyin.com/video/7657524389813947674",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-01"
+                  },
+                  {
+                      "id":  "7657434518546091305",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "普通人都在Vibe Coding啥（第一期：视觉灵感采集等）",
+                      "author":  "珍妮丁丁说",
+                      "url":  "https://www.douyin.com/video/7657434518546091305",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-01"
+                  },
+                  {
+                      "id":  "7657244326849719483",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "AI重拍《魔卡少女樱》与《七龙珠》悟空变超赛1",
+                      "author":  "白江WhiteR",
+                      "url":  "https://www.douyin.com/video/7657244326849719483",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-07-01"
+                  },
+                  {
+                      "id":  "7657021118428646708",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "AI短剧氛围感：“特写进”运镜技巧",
+                      "author":  "脸子（AI影视）",
+                      "url":  "https://www.douyin.com/video/7657021118428646708",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-30"
+                  },
+                  {
+                      "id":  "7656486764768529714",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "AI魔改Mineradio为多端通用自部署网页端",
+                      "author":  "阿浩会省钱",
+                      "url":  "https://www.douyin.com/video/7656486764768529714",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-29"
+                  },
+                  {
+                      "id":  "7656373957114088302",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "即梦AI「4K高清修复」Skill",
+                      "author":  "爆蛋BD",
+                      "url":  "https://www.douyin.com/video/7656373957114088302",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-28"
+                  },
+                  {
+                      "id":  "7655293174235073844",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Vibe Coding雷达（快速找上手项目/Codex）",
+                      "author":  "晓白和林亦",
+                      "url":  "https://www.douyin.com/video/7655293174235073844",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-25"
+                  },
+                  {
+                      "id":  "7655291785819721000",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "精准捏脸：制作原创不侵权的AI角色",
+                      "author":  "刺猬星球super-i",
+                      "url":  "https://www.douyin.com/video/7655291785819721000",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-25"
+                  },
+                  {
+                      "id":  "7654826766774635802",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Mineradio音乐可视化播放器（VibeCoding）",
+                      "author":  "WAVE",
+                      "url":  "https://www.douyin.com/video/7654826766774635802",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-24"
+                  },
+                  {
+                      "id":  "7654549016634169763",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Codex录一次AE操作自动生成教程Skill",
+                      "author":  "Kiki",
+                      "url":  "https://www.douyin.com/video/7654549016634169763",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-23"
+                  },
+                  {
+                      "id":  "7654506943226483795",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "设计师必备5款高频Design Skill推荐",
+                      "author":  "派大鑫",
+                      "url":  "https://www.douyin.com/video/7654506943226483795",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-23"
+                  },
+                  {
+                      "id":  "7654376548291714532",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "VibeCoding可视化音乐播放器内测",
+                      "author":  "Sunday",
+                      "url":  "https://www.douyin.com/video/7654376548291714532",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-23"
+                  },
+                  {
+                      "id":  "7654225325253020963",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "用AI做火柴人动画",
+                      "author":  "Juang_42号搭车客",
+                      "url":  "https://www.douyin.com/video/7654225325253020963",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-22"
+                  },
+                  {
+                      "id":  "7654069482272476426",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "vibe-motion v1.1.0发布：音画同步动画",
+                      "author":  "浙大猫学长",
+                      "url":  "https://www.douyin.com/video/7654069482272476426",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-22"
+                  },
+                  {
+                      "id":  "7653781500505300462",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Codex + Cowart = 无限画布",
+                      "author":  "Ai探长",
+                      "url":  "https://www.douyin.com/video/7653781500505300462",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-21"
+                  },
+                  {
+                      "id":  "7653058299462492843",
+                      "kind":  "图文",
+                      "subtopic":  "Agent/编程",
+                      "title":  "VibeCoding大赏本周作品推荐（三维诗词星系/截图转矢量动画）",
+                      "author":  "抖音科技",
+                      "url":  "https://www.douyin.com/note/7653058299462492843",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-19"
+                  },
+                  {
+                      "id":  "7652696706538163456",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "开源macOS提词器应用CueRecord（VibeCoding）",
+                      "author":  "Nolansay",
+                      "url":  "https://www.douyin.com/video/7652696706538163456",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-18"
+                  },
+                  {
+                      "id":  "7652603291045481780",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "LibTV导演台精准构图，告别抽卡",
+                      "author":  "夜不眠Lost",
+                      "url":  "https://www.douyin.com/video/7652603291045481780",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-18"
+                  },
+                  {
+                      "id":  "7652587678101497458",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "制作文本动效Demo的AI网站推荐",
+                      "author":  "便便设计铺",
+                      "url":  "https://www.douyin.com/video/7652587678101497458",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-18"
+                  },
+                  {
+                      "id":  "7651881626032442650",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "告别PPT！用HTML搞定汇报（VibeCoding）",
+                      "author":  "我是戴伦",
+                      "url":  "https://www.douyin.com/video/7651881626032442650",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-16"
+                  },
+                  {
+                      "id":  "7650488362314239267",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "VibeCoding：怎么给自己造一个AI外脑知识库",
+                      "author":  "是花子呀_",
+                      "url":  "https://www.douyin.com/video/7650488362314239267",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-12"
+                  },
+                  {
+                      "id":  "7650471484603855289",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "用小黑Skill定制自己的IP配图",
+                      "author":  "Esther不二",
+                      "url":  "https://www.douyin.com/video/7650471484603855289",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-12"
+                  },
+                  {
+                      "id":  "7650106006073502949",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "提示词模板与国产爱死机工作流画布",
+                      "author":  "剪辑师的修改意见",
+                      "url":  "https://www.douyin.com/video/7650106006073502949",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-11"
+                  },
+                  {
+                      "id":  "7650037349753179434",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "把任何想造的东西变成完整方案的AI工具（外骨骼/DIY）",
+                      "author":  "微微辣不加班",
+                      "url":  "https://www.douyin.com/video/7650037349753179434",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-11"
+                  },
+                  {
+                      "id":  "7649987398285249798",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "一句话让Codex多Agent自主协同工作机制",
+                      "author":  "珍妮丁丁说",
+                      "url":  "https://www.douyin.com/video/7649987398285249798",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-11"
+                  },
+                  {
+                      "id":  "7649278316955946275",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "AI智能体时代一人自媒体跃迁复盘",
+                      "author":  "认知便利店M!",
+                      "url":  "https://www.douyin.com/video/7649278316955946275",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-09"
+                  },
+                  {
+                      "id":  "7648983549249372657",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "免费自然AI克隆音工具推荐",
+                      "author":  "喂鱼",
+                      "url":  "https://www.douyin.com/video/7648983549249372657",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-08"
+                  },
+                  {
+                      "id":  "7648815099590790440",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "一条视频讲透Codex插件生态",
+                      "author":  "文走走的Ai分享",
+                      "url":  "https://www.douyin.com/video/7648815099590790440",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-08"
+                  },
+                  {
+                      "id":  "7648701695706385718",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "OpenAI官方是怎么用Codex的？",
+                      "author":  "Josh的AI笔记",
+                      "url":  "https://www.douyin.com/video/7648701695706385718",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-08"
+                  },
+                  {
+                      "id":  "7648622954477024890",
+                      "kind":  "图文",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Codex千万别裸装，必装热门插件/Skill",
+                      "author":  "叫我狸主任",
+                      "url":  "https://www.douyin.com/note/7648622954477024890",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-07"
+                  },
+                  {
+                      "id":  "7648462407106432319",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "一天一个Codex神器：Date-Analytics",
+                      "author":  "杜大春（开发版）",
+                      "url":  "https://www.douyin.com/video/7648462407106432319",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-07"
+                  },
+                  {
+                      "id":  "7647820722244488474",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "国产“爱死机”《丧尸清道夫》图片资产与整体创作思路分享（2条）",
+                      "author":  "Mx-Shell",
+                      "url":  "https://www.douyin.com/video/7647820722244488474",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-05"
+                  },
+                  {
+                      "id":  "7647753549673254159",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "AI生成视频：分镜重要吗？",
+                      "author":  "李弱可",
+                      "url":  "https://www.douyin.com/video/7647753549673254159",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-05"
+                  },
+                  {
+                      "id":  "7647511681387531546",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Arduino/ESP32/STM32电路仿真实验（AI工具测评）",
+                      "author":  "大厂咸鱼哥",
+                      "url":  "https://www.douyin.com/video/7647511681387531546",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-04"
+                  },
+                  {
+                      "id":  "7647241031407154560",
+                      "kind":  "图文",
+                      "subtopic":  "工具/提示词",
+                      "title":  "Source引擎初代Low-Poly风格照片Prompt",
+                      "author":  "Jasper",
+                      "url":  "https://www.douyin.com/note/7647241031407154560",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-04"
+                  },
+                  {
+                      "id":  "7647013224465943858",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "国产“爱死机”《丧尸清道夫》图片资产与整体创作思路分享（2条）",
+                      "author":  "Mx-Shell",
+                      "url":  "https://www.douyin.com/video/7647013224465943858",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-03"
+                  },
+                  {
+                      "id":  "7646817970141019003",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "VibeCoding做的饮食记录App「吃一点」",
+                      "author":  "Kite快跑",
+                      "url":  "https://www.douyin.com/video/7646817970141019003",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-06-02"
+                  },
+                  {
+                      "id":  "7646040660864168421",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "10s快速拼/抠图本地App「Pinple」（VibeCoding）",
+                      "author":  "Russ拉索",
+                      "url":  "https://www.douyin.com/video/7646040660864168421",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-31"
+                  },
+                  {
+                      "id":  "7645498751041178934",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "如何用AI生成孤独/宿命感及压迫感镜头画面（2条）",
+                      "author":  "小G-0202",
+                      "url":  "https://www.douyin.com/video/7645498751041178934",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-30"
+                  },
+                  {
+                      "id":  "7645269672903970074",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "3渲2厚涂风格冰球短片《ICE BLOOD》",
+                      "author":  "远镜404",
+                      "url":  "https://www.douyin.com/video/7645269672903970074",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-29"
+                  },
+                  {
+                      "id":  "7644845869564497190",
+                      "kind":  "图文",
+                      "subtopic":  "工具/提示词",
+                      "title":  "高含金量通用提示词分享",
+                      "author":  "柚子科研室",
+                      "url":  "https://www.douyin.com/note/7644845869564497190",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-28"
+                  },
+                  {
+                      "id":  "7644212905101012081",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "VibeCoding：ESP32 Claude状态灯桌搭",
+                      "author":  "糯米",
+                      "url":  "https://www.douyin.com/video/7644212905101012081",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-26"
+                  },
+                  {
+                      "id":  "7643751425227813595",
+                      "kind":  "图文",
+                      "subtopic":  "Agent/编程",
+                      "title":  "VibeCoding：开源ESP32 Cursor状态灯",
+                      "author":  "FAKER",
+                      "url":  "https://www.douyin.com/note/7643751425227813595",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-25"
+                  },
+                  {
+                      "id":  "7643481997658164530",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "2分钟生成大片：Google Omni实测",
+                      "author":  "麦克Mike",
+                      "url":  "https://www.douyin.com/video/7643481997658164530",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-24"
+                  },
+                  {
+                      "id":  "7643317245548006691",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "如何用AI生成孤独/宿命感及压迫感镜头画面（2条）",
+                      "author":  "小G-0202",
+                      "url":  "https://www.douyin.com/video/7643317245548006691",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-24"
+                  },
+                  {
+                      "id":  "7643309165565316395",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "AI重做《黑袍纠察队》祖国人结局",
+                      "author":  "林花",
+                      "url":  "https://www.douyin.com/video/7643309165565316395",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-24"
+                  },
+                  {
+                      "id":  "7643003600628757147",
+                      "kind":  "图文",
+                      "subtopic":  "工具/提示词",
+                      "title":  "AIGC战术穿搭概念角色设计",
+                      "author":  "SomeWhale",
+                      "url":  "https://www.douyin.com/note/7643003600628757147",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-23"
+                  },
+                  {
+                      "id":  "7642887919082349028",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "什么叫真正与AI协作，而不是下任务",
+                      "author":  "瑶瑶",
+                      "url":  "https://www.douyin.com/video/7642887919082349028",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-23"
+                  },
+                  {
+                      "id":  "7642651909580475658",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "Flow智能体一键搞定14分镜",
+                      "author":  "AIGC创意教育坊",
+                      "url":  "https://www.douyin.com/video/7642651909580475658",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-22"
+                  },
+                  {
+                      "id":  "7642374728384105738",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Obsidian + AI工作台，0代码3步实现操控台首页",
+                      "author":  "Kiven大汉堡",
+                      "url":  "https://www.douyin.com/video/7642374728384105738",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-21"
+                  },
+                  {
+                      "id":  "7642361133782160113",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Codex超好用Skills推荐（AnySearch等）",
+                      "author":  "萌萌本萌🌸🌸🌸",
+                      "url":  "https://www.douyin.com/video/7642361133782160113",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-21"
+                  },
+                  {
+                      "id":  "7642012047996083314",
+                      "kind":  "图文",
+                      "subtopic":  "生图/视频",
+                      "title":  "Nano Banana系列AI图像稳定性与世界构建总结",
+                      "author":  "好钢用在刀把儿上",
+                      "url":  "https://www.douyin.com/note/7642012047996083314",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-21"
+                  },
+                  {
+                      "id":  "7641947691248880915",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "AIGC + Photoshop协同制作Low Poly风格教程",
+                      "author":  "ZIMM",
+                      "url":  "https://www.douyin.com/video/7641947691248880915",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-20"
+                  },
+                  {
+                      "id":  "7641947223832654514",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "在线电子电路模拟仿真、3D设计与可视化编程",
+                      "author":  "夜来工具香",
+                      "url":  "https://www.douyin.com/video/7641947223832654514",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-20"
+                  },
+                  {
+                      "id":  "7641825455943937142",
+                      "kind":  "图文",
+                      "subtopic":  "工具/提示词",
+                      "title":  "Atomic Revue AI概念设计教程成图",
+                      "author":  "木辛",
+                      "url":  "https://www.douyin.com/note/7641825455943937142",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-20"
+                  },
+                  {
+                      "id":  "7641799063041494278",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "AI漫剧/短剧分镜实战入门",
+                      "author":  "老白的分镜",
+                      "url":  "https://www.douyin.com/video/7641799063041494278",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-20"
+                  },
+                  {
+                      "id":  "7641591386042666282",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "超十万人看过的AI粘土动画教程第3集（生视频与提示词模板）",
+                      "author":  "乔八万",
+                      "url":  "https://www.douyin.com/video/7641591386042666282",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-19"
+                  },
+                  {
+                      "id":  "7641417428673116799",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "AI邪修视频无痕去文字/字幕神器，及AI视频30+语种翻译（2条）",
+                      "author":  "OpenCutAI工具",
+                      "url":  "https://www.douyin.com/video/7641417428673116799",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-19"
+                  },
+                  {
+                      "id":  "7641387402447146274",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Obsidian加Codex，最强AI知识库",
+                      "author":  "FredTalk",
+                      "url":  "https://www.douyin.com/video/7641387402447146274",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-19"
+                  },
+                  {
+                      "id":  "7640827612880801050",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "用Codex制作即梦AIGC视频工作流",
+                      "author":  "猴子称大王",
+                      "url":  "https://www.douyin.com/video/7640827612880801050",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-17"
+                  },
+                  {
+                      "id":  "7640827329316691619",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "未来风AI系统界面概念产品设计审美参考",
+                      "author":  "设计碎碎念",
+                      "url":  "https://www.douyin.com/video/7640827329316691619",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-17"
+                  },
+                  {
+                      "id":  "7640749615852428145",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "类苹果UI风格Skill，让AI编程前端UI可控",
+                      "author":  "瀚辰电商",
+                      "url":  "https://www.douyin.com/video/7640749615852428145",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-17"
+                  },
+                  {
+                      "id":  "7640032396510909348",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "AI重拍《魔卡少女樱》与《七龙珠》悟空变超赛1",
+                      "author":  "白江WhiteR",
+                      "url":  "https://www.douyin.com/video/7640032396510909348",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-15"
+                  },
+                  {
+                      "id":  "7639956837744526065",
+                      "kind":  "图文",
+                      "subtopic":  "工具/提示词",
+                      "title":  "超简单AI像素粒子风配色转换教程",
+                      "author":  "我石头呢",
+                      "url":  "https://www.douyin.com/note/7639956837744526065",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-15"
+                  },
+                  {
+                      "id":  "7639769366380203327",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "6个UI动效类网站拉高AI Coding页面质量",
+                      "author":  "邪饿马丁",
+                      "url":  "https://www.douyin.com/video/7639769366380203327",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-14"
+                  },
+                  {
+                      "id":  "7639728159406984474",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "2分钟用VibeCoding做桌面小狗陪上班",
+                      "author":  "HiHi小壮",
+                      "url":  "https://www.douyin.com/video/7639728159406984474",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-14"
+                  },
+                  {
+                      "id":  "7639686388052479258",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "国产爱死机AIGC提示词与皮克斯动画“焚诀”干货",
+                      "author":  "何止维",
+                      "url":  "https://www.douyin.com/video/7639686388052479258",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-14"
+                  },
+                  {
+                      "id":  "7639656454147869952",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "动森UI库（前端/React/开源）",
+                      "author":  "晋城鼎峰网络科技",
+                      "url":  "https://www.douyin.com/video/7639656454147869952",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-14"
+                  },
+                  {
+                      "id":  "7639011168836855803",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "AI配音没感情？3步调出演员级真实感",
+                      "author":  "李一帆",
+                      "url":  "https://www.douyin.com/video/7639011168836855803",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-12"
+                  },
+                  {
+                      "id":  "7638606929224577151",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "挑战用Skill自动做视频，告别手搓AI",
+                      "author":  "思乃泡",
+                      "url":  "https://www.douyin.com/video/7638606929224577151",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-11"
+                  },
+                  {
+                      "id":  "7638571914318892328",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "Image2 + Seedance2.0分镜/角色直出工作流（2条）",
+                      "author":  "AIGC设计师",
+                      "url":  "https://www.douyin.com/video/7638571914318892328",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-11"
+                  },
+                  {
+                      "id":  "7638540220736064778",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "5小时用VibeCoding做出AI宇宙系统MVP",
+                      "author":  "jackie\u0026AI",
+                      "url":  "https://www.douyin.com/video/7638540220736064778",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-11"
+                  },
+                  {
+                      "id":  "7638534042325675899",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "GPT Image2 × Seedance2.0 八分镜故事板直出电影级动画",
+                      "author":  "大狗嚼嚼嚼",
+                      "url":  "https://www.douyin.com/video/7638534042325675899",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-11"
+                  },
+                  {
+                      "id":  "7638372894598270246",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Codex额度不够烧？试试接DeepSeek V4",
+                      "author":  "木马_MUMAI",
+                      "url":  "https://www.douyin.com/video/7638372894598270246",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-11"
+                  },
+                  {
+                      "id":  "7637899938038462821",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Codex + HyperFrames + Remotion做AI视频",
+                      "author":  "袁泰航.",
+                      "url":  "https://www.douyin.com/video/7637899938038462821",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-09"
+                  },
+                  {
+                      "id":  "7637898089663040783",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Claude Code + DeepSeek安装与使用教程",
+                      "author":  "大牙大",
+                      "url":  "https://www.douyin.com/video/7637898089663040783",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-09"
+                  },
+                  {
+                      "id":  "7637766334687841577",
+                      "kind":  "图文",
+                      "subtopic":  "工具/提示词",
+                      "title":  "角色说明书完整思路、迪特拉姆斯超拟物图标、角色到动作设计流程（3条）",
+                      "author":  "鹿言 aigc",
+                      "url":  "https://www.douyin.com/note/7637766334687841577",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-09"
+                  },
+                  {
+                      "id":  "7637528968758324707",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Obsidian + Codex搭建个人AI知识库",
+                      "author":  "黄工（土木AI）",
+                      "url":  "https://www.douyin.com/video/7637528968758324707",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-08"
+                  },
+                  {
+                      "id":  "7637473280537988395",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "如何快速提升AI角色的“演技”",
+                      "author":  "刺猬星球super-i",
+                      "url":  "https://www.douyin.com/video/7637473280537988395",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-08"
+                  },
+                  {
+                      "id":  "7637452352902925603",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "Image2 + Seedance2.0分镜/角色直出工作流（2条）",
+                      "author":  "AIGC设计师",
+                      "url":  "https://www.douyin.com/video/7637452352902925603",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-08"
+                  },
+                  {
+                      "id":  "7637413768187727119",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "跨境电商停止带货抽卡的AI视频方案",
+                      "author":  "乐可聊AI",
+                      "url":  "https://www.douyin.com/video/7637413768187727119",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-08"
+                  },
+                  {
+                      "id":  "7637393055569562931",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "Image2故事板 + Seedance 2.0制作电影级视频",
+                      "author":  "AI游戏课堂",
+                      "url":  "https://www.douyin.com/video/7637393055569562931",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-08"
+                  },
+                  {
+                      "id":  "7637100975509399537",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "RunningHub (rhtv) AI视频操作免等待分享",
+                      "author":  "无情狗明",
+                      "url":  "https://www.douyin.com/video/7637100975509399537",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-07"
+                  },
+                  {
+                      "id":  "7637082949514546466",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "用Codex跑通自媒体内容运营全流程",
+                      "author":  "珍妮丁丁说",
+                      "url":  "https://www.douyin.com/video/7637082949514546466",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-07"
+                  },
+                  {
+                      "id":  "7637002789507386665",
+                      "kind":  "图文",
+                      "subtopic":  "工具/提示词",
+                      "title":  "角色说明书完整思路、迪特拉姆斯超拟物图标、角色到动作设计流程（3条）",
+                      "author":  "鹿言 aigc",
+                      "url":  "https://www.douyin.com/note/7637002789507386665",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-07"
+                  },
+                  {
+                      "id":  "7636994327324077732",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "陈泽AI短剧大赛《曾经的王》",
+                      "author":  "黄桃肥波",
+                      "url":  "https://www.douyin.com/video/7636994327324077732",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-07"
+                  },
+                  {
+                      "id":  "7636789936997289258",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Codex HyperFrames插件一句话生成网站宣传视频",
+                      "author":  "Yuuhann",
+                      "url":  "https://www.douyin.com/video/7636789936997289258",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-06"
+                  },
+                  {
+                      "id":  "7636770585435000073",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "一句话生成视频：Codex + HyperFrames插件",
+                      "author":  "天哥",
+                      "url":  "https://www.douyin.com/video/7636770585435000073",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-06"
+                  },
+                  {
+                      "id":  "7636743311356726543",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "CodeX的Hermes项目管家拆任务防翻车",
+                      "author":  "关工聊编程",
+                      "url":  "https://www.douyin.com/video/7636743311356726543",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-06"
+                  },
+                  {
+                      "id":  "7636642575738671579",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Codex + HyperFrames一句话出片",
+                      "author":  "凯文不要嗨",
+                      "url":  "https://www.douyin.com/video/7636642575738671579",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-06"
+                  },
+                  {
+                      "id":  "7636641317992823375",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "三步搞定Claude Code自定义Skill",
+                      "author":  "AI增长观察室",
+                      "url":  "https://www.douyin.com/video/7636641317992823375",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-06"
+                  },
+                  {
+                      "id":  "7636352251627425058",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Vibe Coding零基础教程：对AI说话做出软件",
+                      "author":  "大牙大",
+                      "url":  "https://www.douyin.com/video/7636352251627425058",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-05"
+                  },
+                  {
+                      "id":  "7635603420203732278",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "越枯燥的AI任务越接近企业真实预算",
+                      "author":  "一只耍废的猫",
+                      "url":  "https://www.douyin.com/video/7635603420203732278",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-03"
+                  },
+                  {
+                      "id":  "7635282266801166565",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "Image2故事板直出视频 \u0026 动作拆解生成舞蹈教程（2条）",
+                      "author":  "Jac.key",
+                      "url":  "https://www.douyin.com/video/7635282266801166565",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-02"
+                  },
+                  {
+                      "id":  "7635237566043688238",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Claude Code必装开源Skill：andrej-karpathy-skills",
+                      "author":  "我是阿众",
+                      "url":  "https://www.douyin.com/video/7635237566043688238",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-05-02"
+                  },
+                  {
+                      "id":  "7634411709164625381",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "Image2故事板直出视频 \u0026 动作拆解生成舞蹈教程（2条）",
+                      "author":  "Jac.key",
+                      "url":  "https://www.douyin.com/video/7634411709164625381",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-30"
+                  },
+                  {
+                      "id":  "7634145036032085298",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Codex零基础终极保姆级教程（安装/Skills/自动化）",
+                      "author":  "木子不写代码",
+                      "url":  "https://www.douyin.com/video/7634145036032085298",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-29"
+                  },
+                  {
+                      "id":  "7633739776470582257",
+                      "kind":  "图文",
+                      "subtopic":  "工具/提示词",
+                      "title":  "如何让GPT-Image-2更落地",
+                      "author":  "我石头呢",
+                      "url":  "https://www.douyin.com/note/7633739776470582257",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-28"
+                  },
+                  {
+                      "id":  "7633361009570286894",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Codex的7个非写代码隐藏玩法",
+                      "author":  "我是戴伦",
+                      "url":  "https://www.douyin.com/video/7633361009570286894",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-27"
+                  },
+                  {
+                      "id":  "7633312895095840692",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "把Claude Code当24小时工程师用的配置思路",
+                      "author":  "AI增长观察室",
+                      "url":  "https://www.douyin.com/video/7633312895095840692",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-27"
+                  },
+                  {
+                      "id":  "7633125070038125830",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "完美复刻百万播放“少女与奶牛猫”AI视频完整流程",
+                      "author":  "浮空猫",
+                      "url":  "https://www.douyin.com/video/7633125070038125830",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-27"
+                  },
+                  {
+                      "id":  "7633072515383905586",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Claude Code官方30分钟40个核心指令免费中文版",
+                      "author":  "逻辑智能",
+                      "url":  "https://www.douyin.com/video/7633072515383905586",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-26"
+                  },
+                  {
+                      "id":  "7632242006555338990",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "小云雀Seedance2.0图生视频邪修玩法",
+                      "author":  "NoNeo",
+                      "url":  "https://www.douyin.com/video/7632242006555338990",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-24"
+                  },
+                  {
+                      "id":  "7632229335432252710",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "NeoGPT Image2.0多人分镜制作教程",
+                      "author":  "Neowow小客服",
+                      "url":  "https://www.douyin.com/video/7632229335432252710",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-24"
+                  },
+                  {
+                      "id":  "7632079235066137871",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "GPT-5.5发布一分钟看懂",
+                      "author":  "阿朱星际漫步",
+                      "url":  "https://www.douyin.com/video/7632079235066137871",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-24"
+                  },
+                  {
+                      "id":  "7631930448541269605",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "AI创作浪潮计划史诗短片",
+                      "author":  "我的名字叫红",
+                      "url":  "https://www.douyin.com/video/7631930448541269605",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-23"
+                  },
+                  {
+                      "id":  "7631881444993797416",
+                      "kind":  "图文",
+                      "subtopic":  "工具/提示词",
+                      "title":  "5分钟学会用AI制作歌曲（0乐理出曲）",
+                      "author":  "PixelHacker",
+                      "url":  "https://www.douyin.com/note/7631881444993797416",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-23"
+                  },
+                  {
+                      "id":  "7631581803228319027",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "串联CodeX、Claude等AI Agent不写代码开发App拆解",
+                      "author":  "小野同学",
+                      "url":  "https://www.douyin.com/video/7631581803228319027",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-22"
+                  },
+                  {
+                      "id":  "7631508301109281649",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "不会还有人自己写提示词吧（AI辅助写Prompt）",
+                      "author":  "一枚小k",
+                      "url":  "https://www.douyin.com/video/7631508301109281649",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-22"
+                  },
+                  {
+                      "id":  "7631483596208901439",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "AI语音输入取代键盘（Typeless/闪电说/智谱AI输入法/秘塔回响）",
+                      "author":  "休康",
+                      "url":  "https://www.douyin.com/video/7631483596208901439",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-22"
+                  },
+                  {
+                      "id":  "7631231004384542949",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "专为设计师开发的AI集合性制图画布功能介绍",
+                      "author":  "陈诺-KAKA",
+                      "url":  "https://www.douyin.com/video/7631231004384542949",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-21"
+                  },
+                  {
+                      "id":  "7630959261840919854",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "自制AI画布接入Seedance2.0人物/场景一致性演示",
+                      "author":  "阿硕讲ai",
+                      "url":  "https://www.douyin.com/video/7630959261840919854",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-21"
+                  },
+                  {
+                      "id":  "7630667395077508587",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "油管/TikTok高潜力AI剪辑类型视频",
+                      "author":  "波波清醒了",
+                      "url":  "https://www.douyin.com/video/7630667395077508587",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-20"
+                  },
+                  {
+                      "id":  "7630629631754217907",
+                      "kind":  "图文",
+                      "subtopic":  "工具/提示词",
+                      "title":  "Banana线稿精准控图不翻车方法",
+                      "author":  "匿名作者",
+                      "url":  "https://www.douyin.com/note/7630629631754217907",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-20"
+                  },
+                  {
+                      "id":  "7630443523590325161",
+                      "kind":  "图文",
+                      "subtopic":  "生图/视频",
+                      "title":  "简笔画分区控制Seedance多人场景",
+                      "author":  "小绿",
+                      "url":  "https://www.douyin.com/note/7630443523590325161",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-19"
+                  },
+                  {
+                      "id":  "7630408133671955572",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "AI生成多角色风格统一喂饭教程",
+                      "author":  "子言AI（华小二团队）",
+                      "url":  "https://www.douyin.com/video/7630408133671955572",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-19"
+                  },
+                  {
+                      "id":  "7629696870536727858",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "LibTV制作短片",
+                      "author":  "野山坡官方",
+                      "url":  "https://www.douyin.com/video/7629696870536727858",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-17"
+                  },
+                  {
+                      "id":  "7629670487672638754",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "用手拯救小人国AI视频教程",
+                      "author":  "Ai训练师大宇",
+                      "url":  "https://www.douyin.com/video/7629670487672638754",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-17"
+                  },
+                  {
+                      "id":  "7629647791958183194",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "实测3000积分攻克AI视频人物速度难题",
+                      "author":  "AI探险家",
+                      "url":  "https://www.douyin.com/video/7629647791958183194",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-17"
+                  },
+                  {
+                      "id":  "7629556216393660746",
+                      "kind":  "图文",
+                      "subtopic":  "工具/提示词",
+                      "title":  "角色说明书完整思路、迪特拉姆斯超拟物图标、角色到动作设计流程（3条）",
+                      "author":  "鹿言 aigc",
+                      "url":  "https://www.douyin.com/note/7629556216393660746",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-17"
+                  },
+                  {
+                      "id":  "7629366262040268082",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "GPT-Image2灰度实测",
+                      "author":  "Yuuhann",
+                      "url":  "https://www.douyin.com/video/7629366262040268082",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-16"
+                  },
+                  {
+                      "id":  "7629341476824173876",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Codex历史记录消失一键恢复教程",
+                      "author":  "阿朱星际漫步",
+                      "url":  "https://www.douyin.com/video/7629341476824173876",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-16"
+                  },
+                  {
+                      "id":  "7629304170427813166",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "Gemini Pro一年订阅经验分享",
+                      "author":  "等一个重置--【代】",
+                      "url":  "https://www.douyin.com/video/7629304170427813166",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-16"
+                  },
+                  {
+                      "id":  "7629284464132115752",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "AI会员生成15秒视频谁最便宜（Seedance）",
+                      "author":  "白无常C4D",
+                      "url":  "https://www.douyin.com/video/7629284464132115752",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-16"
+                  },
+                  {
+                      "id":  "7629181422344388005",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "3步轻松制作跨境电商AI带货视频",
+                      "author":  "老王的Ai日记📖",
+                      "url":  "https://www.douyin.com/video/7629181422344388005",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-16"
+                  },
+                  {
+                      "id":  "7629130484048239680",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "谷歌Vids介绍（Gemini）",
+                      "author":  "杰哥AI实验室",
+                      "url":  "https://www.douyin.com/video/7629130484048239680",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-16"
+                  },
+                  {
+                      "id":  "7628997690470173994",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "AI短片制作分享",
+                      "author":  "林00",
+                      "url":  "https://www.douyin.com/video/7628997690470173994",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-15"
+                  },
+                  {
+                      "id":  "7628603299750497582",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "扣子2.5探索全新Agent World（Claw）",
+                      "author":  "扣子Coze",
+                      "url":  "https://www.douyin.com/video/7628603299750497582",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-14"
+                  },
+                  {
+                      "id":  "7628516209704585338",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "LibTV AI制作日剧MV与歌曲",
+                      "author":  "玩AI的小笼包",
+                      "url":  "https://www.douyin.com/video/7628516209704585338",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-14"
+                  },
+                  {
+                      "id":  "7628436404292406547",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "Gem是Gemini被严重低估的功能：配置与用法",
+                      "author":  "鑫大Ai",
+                      "url":  "https://www.douyin.com/video/7628436404292406547",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-14"
+                  },
+                  {
+                      "id":  "7628415157600914714",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "AI短片《榜样》（seko/seedance2）",
+                      "author":  "编导李让",
+                      "url":  "https://www.douyin.com/video/7628415157600914714",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-14"
+                  },
+                  {
+                      "id":  "7628392861863728113",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "Runway创意变年龄广告短片",
+                      "author":  "国光",
+                      "url":  "https://www.douyin.com/video/7628392861863728113",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-14"
+                  },
+                  {
+                      "id":  "7627725981440706661",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "智创AI自动化海外视频功能",
+                      "author":  "章鱼哥",
+                      "url":  "https://www.douyin.com/video/7627725981440706661",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-12"
+                  },
+                  {
+                      "id":  "7627107266478509327",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "Coze扣子工作流搭建零基础教程",
+                      "author":  "大梁 Max",
+                      "url":  "https://www.douyin.com/video/7627107266478509327",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-10"
+                  },
+                  {
+                      "id":  "7626783832835073178",
+                      "kind":  "图文",
+                      "subtopic":  "工具/提示词",
+                      "title":  "提示词的结构化写法解析",
+                      "author":  "鹿言 aigc",
+                      "url":  "https://www.douyin.com/note/7626783832835073178",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-09"
+                  },
+                  {
+                      "id":  "7626709728403459347",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "3种特殊技巧让AI视频告别“摆拍感”，及精准保持AI场景一致性（2条）",
+                      "author":  "刺猬星球super-i",
+                      "url":  "https://www.douyin.com/video/7626709728403459347",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-09"
+                  },
+                  {
+                      "id":  "7626346767613882810",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "免费AI提示词与工作流学习平台",
+                      "author":  "程序员豆腐",
+                      "url":  "https://www.douyin.com/video/7626346767613882810",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-08"
+                  },
+                  {
+                      "id":  "7626266327640579711",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "谷歌Gemini终于完整了",
+                      "author":  "酱紫表",
+                      "url":  "https://www.douyin.com/video/7626266327640579711",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-08"
+                  },
+                  {
+                      "id":  "7626183473325956345",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "即梦AI推出Octo：全流程AI原生动态叙事创作工具",
+                      "author":  "嫦娥偷吃臭豆腐",
+                      "url":  "https://www.douyin.com/video/7626183473325956345",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-08"
+                  },
+                  {
+                      "id":  "7625546413195283721",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "VibeCoding：开源科普动画标准流程，一句话接入龙虾",
+                      "author":  "浙大猫学长",
+                      "url":  "https://www.douyin.com/video/7625546413195283721",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-06"
+                  },
+                  {
+                      "id":  "7625440214156152074",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "AI自动化YouTube频道四阶段完整系统拆解",
+                      "author":  "闲田",
+                      "url":  "https://www.douyin.com/video/7625440214156152074",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-06"
+                  },
+                  {
+                      "id":  "7624708138852217009",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "一招爽用NanoBanana告别生图失败（Gemini/openclaw）",
+                      "author":  "胖虎玩AI",
+                      "url":  "https://www.douyin.com/video/7624708138852217009",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-04"
+                  },
+                  {
+                      "id":  "7624093321857636282",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "AI宠物庭院创意视频",
+                      "author":  "暴富的咪呀",
+                      "url":  "https://www.douyin.com/video/7624093321857636282",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-04-02"
+                  },
+                  {
+                      "id":  "7622742552785079558",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "0成本NanoBanana2生图自由隐藏入口",
+                      "author":  "宁火火r",
+                      "url":  "https://www.douyin.com/video/7622742552785079558",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-03-30"
+                  },
+                  {
+                      "id":  "7620418889389853986",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "万能AI导演分镜拉片思路",
+                      "author":  "大胖的拍摄课",
+                      "url":  "https://www.douyin.com/video/7620418889389853986",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-03-23"
+                  },
+                  {
+                      "id":  "7620084346619208049",
+                      "kind":  "图文",
+                      "subtopic":  "AI成片",
+                      "title":  "AI你可别让我失望啊（趣味图文）",
+                      "author":  "线条小狗日记",
+                      "url":  "https://www.douyin.com/note/7620084346619208049",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-03-22"
+                  },
+                  {
+                      "id":  "7619958525431153076",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "提高生产力的AI工具推荐",
+                      "author":  "Nymard Official",
+                      "url":  "https://www.douyin.com/video/7619958525431153076",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-03-22"
+                  },
+                  {
+                      "id":  "7619257559836380431",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "别再说Gemini不好用：这两个按钮是核心（PPT/动画）",
+                      "author":  "K森动画",
+                      "url":  "https://www.douyin.com/video/7619257559836380431",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-03-20"
+                  },
+                  {
+                      "id":  "7618965979237986112",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "亲测好用的六大提示词进化心法",
+                      "author":  "老赵的AI提效社",
+                      "url":  "https://www.douyin.com/video/7618965979237986112",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-03-19"
+                  },
+                  {
+                      "id":  "7618517779796331816",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "用AI 2分钟复刻3种苹果发布会无缝转场",
+                      "author":  "无名NonameS",
+                      "url":  "https://www.douyin.com/video/7618517779796331816",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-03-18"
+                  },
+                  {
+                      "id":  "7617801990097112366",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "邪修！3招教你如何保持AI声音的一致性（角色声音参考/Gemini设计音色/声音库） #aigc #ai声音",
+                      "author":  "刺猬星球super-i",
+                      "url":  "https://www.douyin.com/video/7617801990097112366",
+                      "source":  "早期搜索补漏",
+                      "pub_date":  "2026-03-16"
+                  },
+                  {
+                      "id":  "7617687948942640484",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "AI邪修视频无痕去文字/字幕神器，及AI视频30+语种翻译（2条）",
+                      "author":  "OpenCutAI工具",
+                      "url":  "https://www.douyin.com/video/7617687948942640484",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-03-16"
+                  },
+                  {
+                      "id":  "7616707788718351281",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "用AI做商业广告大片",
+                      "author":  "Neo小海",
+                      "url":  "https://www.douyin.com/video/7616707788718351281",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-03-13"
+                  },
+                  {
+                      "id":  "7616685422625819914",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "工作日的一天vlog（AI创作浪潮计划）",
+                      "author":  "哈基米因",
+                      "url":  "https://www.douyin.com/video/7616685422625819914",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-03-13"
+                  },
+                  {
+                      "id":  "7615934494918430002",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "8个使用nanobanana的进阶技巧 让你的生图效果从好提升到优秀 #ai新星计划 #nanobanana #咒语 #aigc",
+                      "author":  "西瓜的皮",
+                      "url":  "https://www.douyin.com/video/7615934494918430002",
+                      "source":  "早期搜索补漏",
+                      "pub_date":  "2026-03-11"
+                  },
+                  {
+                      "id":  "7615447666566161818",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "武康大楼Ai生张效果 #ai #即梦 #seedance2.0 #豆包",
+                      "author":  "礼尚往来",
+                      "url":  "https://www.douyin.com/video/7615447666566161818",
+                      "source":  "早期搜索补漏",
+                      "pub_date":  "2026-03-10"
+                  },
+                  {
+                      "id":  "7614891445359023194",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "Seedance2.0搞笑动漫视频保姆级教程",
+                      "author":  "星辰ai",
+                      "url":  "https://www.douyin.com/video/7614891445359023194",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-03-08"
+                  },
+                  {
+                      "id":  "7614366298848376739",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "没时间缅怀openclaw了 接下来登场的是GPT 5.4 #openclaw #GPT5.4 #AI自动化",
+                      "author":  "Kudonn",
+                      "url":  "https://www.douyin.com/video/7614366298848376739",
+                      "source":  "早期搜索补漏",
+                      "pub_date":  "2026-03-07"
+                  },
+                  {
+                      "id":  "7611553887351141294",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "10倍效率！用九宫格分镜完成一支完整的影片，Ai工作流拆解（Gemini定分镜+九宫格控一致性）",
+                      "author":  "Shine Ai",
+                      "url":  "https://www.douyin.com/video/7611553887351141294",
+                      "source":  "早期搜索补漏",
+                      "pub_date":  "2026-02-27"
+                  },
+                  {
+                      "id":  "7611079948203314442",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "Seedance2.0人物上传不了的一个解决办法，亲测有用！ #AIGC #ai #SEEDANCE2",
+                      "author":  "蘸点儿AI酱",
+                      "url":  "https://www.douyin.com/video/7611079948203314442",
+                      "source":  "早期搜索补漏",
+                      "pub_date":  "2026-02-26"
+                  },
+                  {
+                      "id":  "7610799561988263174",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "近万字、上百个案例，深度测评Seedance2.0（含AI视频教程文档） #AI视频 #Seedance2",
+                      "author":  "徐老师AI",
+                      "url":  "https://www.douyin.com/video/7610799561988263174",
+                      "source":  "早期搜索补漏",
+                      "pub_date":  "2026-02-25"
+                  },
+                  {
+                      "id":  "7610781915218655226",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "1分钟教你用AI爆改多分镜韩女风广告片 #AI视频 #AI教程 #可灵 #AI智能分镜",
+                      "author":  "陶特斯",
+                      "url":  "https://www.douyin.com/video/7610781915218655226",
+                      "source":  "早期搜索补漏",
+                      "pub_date":  "2026-02-25"
+                  },
+                  {
+                      "id":  "7610429190520720682",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "2026年普通人必学的7大AI工具 #AI #AI工具 #AI新星计划",
+                      "author":  "王较劲",
+                      "url":  "https://www.douyin.com/video/7610429190520720682",
+                      "source":  "早期搜索补漏",
+                      "pub_date":  "2026-02-24"
+                  },
+                  {
+                      "id":  "7608704455000837395",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Claude code诞生记：创造者Boris分享开发过程 #ai新星计划 #ClaudeCode",
+                      "author":  "基地",
+                      "url":  "https://www.douyin.com/video/7608704455000837395",
+                      "source":  "早期搜索补漏",
+                      "pub_date":  "2026-02-20"
+                  },
+                  {
+                      "id":  "7606263439354383659",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "有手就行！傻瓜式AI分镜图教程，看完你的第一部短片就出来了 #AI漫剧 #gemini #九宫格分镜",
+                      "author":  "Hey七导",
+                      "url":  "https://www.douyin.com/video/7606263439354383659",
+                      "source":  "早期搜索补漏",
+                      "pub_date":  "2026-02-13"
+                  },
+                  {
+                      "id":  "7606258432044495345",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "快速生成/拆解25或9宫格及即梦Seedance 2.0提示词的方法 #分镜提示词 #Seedance2",
+                      "author":  "洋洋彡丶漫反设教育科技",
+                      "url":  "https://www.douyin.com/video/7606258432044495345",
+                      "source":  "早期搜索补漏",
+                      "pub_date":  "2026-02-13"
+                  },
+                  {
+                      "id":  "7604944792107175214",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "一次教会！新手礼包｜即梦 Seedance2.0 八种玩法（附详细提示词） #AI #seedance2 #即梦AI",
+                      "author":  "谟音卡卡",
+                      "url":  "https://www.douyin.com/video/7604944792107175214",
+                      "source":  "早期搜索补漏",
+                      "pub_date":  "2026-02-10"
+                  },
+                  {
+                      "id":  "7603333216254086441",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "邪修！3个方法教你精准控制AI的“微表情” #aigc #flowpix",
+                      "author":  "刺猬星球super-i",
+                      "url":  "https://www.douyin.com/video/7603333216254086441",
+                      "source":  "早期搜索补漏",
+                      "pub_date":  "2026-02-05"
+                  },
+                  {
+                      "id":  "7598127460093365567",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "邪修！3个技巧教你如何利用 AI 给画面调色！（JSON代码控制色彩复刻风格） #aigc #后期调色",
+                      "author":  "刺猬星球super-i",
+                      "url":  "https://www.douyin.com/video/7598127460093365567",
+                      "source":  "早期搜索补漏",
+                      "pub_date":  "2026-01-22"
+                  },
+                  {
+                      "id":  "7596681566747692339",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "Coze实战教程：《葬经人》短视频工作流一键生成",
+                      "author":  "阿布AI札记",
+                      "url":  "https://www.douyin.com/video/7596681566747692339",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-01-18"
+                  },
+                  {
+                      "id":  "7595157950709124371",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "3种特殊技巧让AI视频告别“摆拍感”，及精准保持AI场景一致性（2条）",
+                      "author":  "刺猬星球super-i",
+                      "url":  "https://www.douyin.com/video/7595157950709124371",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-01-14"
+                  },
+                  {
+                      "id":  "7594059130390859046",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "30s用AI替换角色、迁移动作（可灵2.6动作控制） #可灵AI #AIGC #AI工具",
+                      "author":  "酷兔AIGC",
+                      "url":  "https://www.douyin.com/video/7594059130390859046",
+                      "source":  "早期搜索补漏",
+                      "pub_date":  "2026-01-11"
+                  },
+                  {
+                      "id":  "7593325699461647658",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "小白必看！如何正确利用ai反推画面提示词！（锁定不变项/结构骨架/验证错误点） #aigc #提示词",
+                      "author":  "刺猬星球super-i",
+                      "url":  "https://www.douyin.com/video/7593325699461647658",
+                      "source":  "早期搜索补漏",
+                      "pub_date":  "2026-01-09"
+                  },
+                  {
+                      "id":  "7591816823465610559",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "进阶！三个步骤教你正确掌握AI的json生图（JSON提示词架构） #ai #人工智能",
+                      "author":  "刺猬星球super-i",
+                      "url":  "https://www.douyin.com/video/7591816823465610559",
+                      "source":  "早期搜索补漏",
+                      "pub_date":  "2026-01-05"
+                  },
+                  {
+                      "id":  "7590856056156154953",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "《葬经人》反内耗火柴人全流程复刻（含BGM）",
+                      "author":  "阿宁说",
+                      "url":  "https://www.douyin.com/video/7590856056156154953",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-01-03"
+                  },
+                  {
+                      "id":  "7590689118267460915",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "AI时代，什么能力最重要？ #AI新星计划 #AI #人工智能",
+                      "author":  "K森动画",
+                      "url":  "https://www.douyin.com/video/7590689118267460915",
+                      "source":  "早期搜索补漏",
+                      "pub_date":  "2026-01-02"
+                  },
+                  {
+                      "id":  "7589633415622093681",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "Gemini + Banana Pro + 可灵制作童话木偶世界",
+                      "author":  "壮的AI视记",
+                      "url":  "https://www.douyin.com/video/7589633415622093681",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2025-12-30"
+                  },
+                  {
+                      "id":  "7588848832239258899",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "谷歌Veo 3.1保姆级教程（游戏角色展示动画）",
+                      "author":  "七际",
+                      "url":  "https://www.douyin.com/video/7588848832239258899",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2025-12-28"
+                  },
+                  {
+                      "id":  "7588489789490400518",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "1分钟学会6个AI电影级运镜 小云雀seedance1.5pro模型音画同出提示词",
+                      "author":  "酷兔AIGC",
+                      "url":  "https://www.douyin.com/video/7588489789490400518",
+                      "source":  "早期搜索补漏",
+                      "pub_date":  "2025-12-27"
+                  },
+                  {
+                      "id":  "7564420954010946859",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "海外一人公司，用AI做电商独立站案例 #AI #一人公司 #海外创业",
+                      "author":  "H船长",
+                      "url":  "https://www.douyin.com/video/7564420954010946859",
+                      "source":  "早期搜索补漏",
+                      "pub_date":  "2025-10-23"
+                  },
+                  {
+                      "id":  "7564193802355084596",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "去除即梦AI水印的两种方法",
+                      "author":  "果酱君",
+                      "url":  "https://www.douyin.com/video/7564193802355084596",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2025-10-23"
+                  },
+                  {
+                      "id":  "7557730065203612974",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "AI自动生成爆款合集视频！推荐GitHub开源项目 AutoClip 视频高光切片自动化工具 #GitHub #AI",
+                      "author":  "图寻不熬夜",
+                      "url":  "https://www.douyin.com/video/7557730065203612974",
+                      "source":  "早期搜索补漏",
+                      "pub_date":  "2025-10-05"
+                  },
+                  {
+                      "id":  "7220811929374231846",
+                      "kind":  "图文",
+                      "subtopic":  "生图/视频",
+                      "title":  "AI工具：6款实用工具，助你高效工作（ChatGPT/Midjourney）",
+                      "author":  "大彭子🍑",
+                      "url":  "https://www.douyin.com/note/7220811929374231846",
+                      "source":  "旧收藏夹·技能",
+                      "pub_date":  "2023-04-11"
+                  },
+                  {
+                      "id":  "7220693924657089829",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "目前我用到非常好用的ai图片处理工具，简单好上手",
+                      "author":  "麟",
+                      "url":  "https://www.douyin.com/video/7220693924657089829",
+                      "source":  "旧收藏夹·技能",
+                      "pub_date":  "2023-04-11"
+                  },
+                  {
+                      "id":  "7220044056200514850",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "盘点本周AI大事(4月9日)｜人类限制AI已达成共识",
+                      "author":  "产品君",
+                      "url":  "https://www.douyin.com/video/7220044056200514850",
+                      "source":  "旧收藏夹·技能",
+                      "pub_date":  "2023-04-09"
+                  },
+                  {
+                      "id":  "7219326382889782589",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "五分钟一张，网易更新用AI做海报的详细教程（Midjourney）",
+                      "author":  "南都",
+                      "url":  "https://www.douyin.com/video/7219326382889782589",
+                      "source":  "旧收藏夹·技能",
+                      "pub_date":  "2023-04-07"
+                  },
+                  {
+                      "id":  "7218497847887432992",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "卷完这一波再也不用卷了，快看看有没有自己的工作内容（AI/ChatGPT/Midjourney/SD）",
+                      "author":  "超能卷的A",
+                      "url":  "https://www.douyin.com/video/7218497847887432992",
+                      "source":  "旧收藏夹·技能",
+                      "pub_date":  "2023-04-05"
+                  },
+                  {
+                      "id":  "7216967648742067517",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "今年之内，设计师的个人能力必须要加上ai训练师属性",
+                      "author":  "Ak007设计师",
+                      "url":  "https://www.douyin.com/video/7216967648742067517",
+                      "source":  "旧收藏夹·技能",
+                      "pub_date":  "2023-04-01"
+                  },
+                  {
+                      "id":  "7213365625425562940",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "Adobe进化成功，加入生成式AI大军（萤火虫/GPT）",
+                      "author":  "北大学渣宇凡（AI版）",
+                      "url":  "https://www.douyin.com/video/7213365625425562940",
+                      "source":  "旧收藏夹·技能",
+                      "pub_date":  "2023-03-22"
+                  },
+                  {
+                      "id":  "7212980735261576508",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "有没有可能，以后的短视频都是AI来做？",
+                      "author":  "老麦的工具库",
+                      "url":  "https://www.douyin.com/video/7212980735261576508",
+                      "source":  "旧收藏夹·技能",
+                      "pub_date":  "2023-03-21"
+                  }
+              ]
+}

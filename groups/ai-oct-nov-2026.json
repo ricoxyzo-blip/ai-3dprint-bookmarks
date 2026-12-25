@@ -1,0 +1,443 @@
+{
+    "meta":  {
+                 "group":  "ai-oct-nov-2026",
+                 "label":  "10–11月 AI 值得看",
+                 "tier":  "main",
+                 "description":  "2026年10月–11月仍有参考价值的 AI / Agent / 编程 / AIGC 内容",
+                 "count":  43,
+                 "sort_order":  "newest_first (douyin_id_desc)",
+                 "updated_at":  "2026-12-25"
+             },
+    "items":  [
+                  {
+                      "id":  "7713750791416447123",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "哈基米桌面端控制电脑干活（谷歌反重力）",
+                      "author":  "来野疯狂的易天",
+                      "url":  "https://www.douyin.com/video/7713750791416447123",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-11-30"
+                  },
+                  {
+                      "id":  "7713483127414377778",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "告别复制粘贴！四步让Gemini指挥Codex自动写代码",
+                      "author":  "用户哥",
+                      "url":  "https://www.douyin.com/video/7713483127414377778",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-11-29"
+                  },
+                  {
+                      "id":  "7713023566089948431",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Antigravity装完必改的6个设置（顺手+省Token）",
+                      "author":  "FredTalk",
+                      "url":  "https://www.douyin.com/video/7713023566089948431",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-11-28"
+                  },
+                  {
+                      "id":  "7712881057921633576",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "绍宋漫画（vibecoding）",
+                      "author":  "恐怖如斯可达鸭",
+                      "url":  "https://www.douyin.com/video/7712881057921633576",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-11-27"
+                  },
+                  {
+                      "id":  "7712113036736327842",
+                      "kind":  "图文",
+                      "subtopic":  "Agent/编程",
+                      "title":  "给AI装上记忆，20岁拿下千万融资",
+                      "author":  "每天认识一个Github用户",
+                      "url":  "https://www.douyin.com/note/7712113036736327842",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-11-25"
+                  },
+                  {
+                      "id":  "7712056189080636722",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "谷歌反重力简单教程：做好这4个设置更好用",
+                      "author":  "大锤师傅",
+                      "url":  "https://www.douyin.com/video/7712056189080636722",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-11-25"
+                  },
+                  {
+                      "id":  "7710525896343506212",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "#AI",
+                      "author":  "Origo",
+                      "url":  "https://www.douyin.com/video/7710525896343506212",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-11-21"
+                  },
+                  {
+                      "id":  "7709876715334067816",
+                      "kind":  "图文",
+                      "subtopic":  "Agent/编程",
+                      "title":  "印度开源大神11万星项目（本地克隆声音等）",
+                      "author":  "每天认识一个Github用户",
+                      "url":  "https://www.douyin.com/note/7709876715334067816",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-11-19"
+                  },
+                  {
+                      "id":  "7709068211077030882",
+                      "kind":  "图文",
+                      "subtopic":  "生图/视频",
+                      "title":  "Seedream 5.5连夜实测",
+                      "author":  "橘子说",
+                      "url":  "https://www.douyin.com/note/7709068211077030882",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-11-17"
+                  },
+                  {
+                      "id":  "7709065911847718194",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "项维仁工笔仕女图（可灵AI）",
+                      "author":  "太白影像",
+                      "url":  "https://www.douyin.com/video/7709065911847718194",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-11-17"
+                  },
+                  {
+                      "id":  "7708611508528643299",
+                      "kind":  "图文",
+                      "subtopic":  "生图/视频",
+                      "title":  "模拟蒙版修图提示词",
+                      "author":  "Delin",
+                      "url":  "https://www.douyin.com/note/7708611508528643299",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-11-16"
+                  },
+                  {
+                      "id":  "7707551198034906403",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "本周GitHub神级项目（Astryx、光驱刻画等5个项目）",
+                      "author":  "FredTalk",
+                      "url":  "https://www.douyin.com/video/7707551198034906403",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-11-13"
+                  },
+                  {
+                      "id":  "7706501808566839717",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "实测即梦动效工作室",
+                      "author":  "奇点未眠",
+                      "url":  "https://www.douyin.com/video/7706501808566839717",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-11-10"
+                  },
+                  {
+                      "id":  "7704908835609429056",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "霸总爱上我合集（OiiOii AI制作）",
+                      "author":  "Ai搞笑小丁",
+                      "url":  "https://www.douyin.com/video/7704908835609429056",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-11-06"
+                  },
+                  {
+                      "id":  "7703770688003312950",
+                      "kind":  "图文",
+                      "subtopic":  "工具/提示词",
+                      "title":  "用AI整理抖音评论区找选题思路",
+                      "author":  "Mr.一新先生•AI",
+                      "url":  "https://www.douyin.com/note/7703770688003312950",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-11-03"
+                  },
+                  {
+                      "id":  "7703574551535876175",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "GitHub开源神器自动画矢量图（豆包）",
+                      "author":  "鸽子『教程看主页』",
+                      "url":  "https://www.douyin.com/video/7703574551535876175",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-11-02"
+                  },
+                  {
+                      "id":  "7703511760792582821",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "开源版GrokBot来了",
+                      "author":  "小嘉实验室",
+                      "url":  "https://www.douyin.com/video/7703511760792582821",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-11-02"
+                  },
+                  {
+                      "id":  "7703076326480205435",
+                      "kind":  "图文",
+                      "subtopic":  "AI成片",
+                      "title":  "成龙AI授权短剧想法",
+                      "author":  "韩沐岑·清和",
+                      "url":  "https://www.douyin.com/note/7703076326480205435",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-11-01"
+                  },
+                  {
+                      "id":  "7702759364079127846",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "给Grok Bot派第一个活（入门第1课）",
+                      "author":  "杰科AI",
+                      "url":  "https://www.douyin.com/video/7702759364079127846",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-31"
+                  },
+                  {
+                      "id":  "7702397055154523430",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Workbuddy积分不够用时怎么办（Codex/开源工作流）",
+                      "author":  "数字游民多态",
+                      "url":  "https://www.douyin.com/video/7702397055154523430",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-30"
+                  },
+                  {
+                      "id":  "7702360085695139107",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "4款免费Mac软件推荐（2026年10月）",
+                      "author":  "Mac_张",
+                      "url":  "https://www.douyin.com/video/7702360085695139107",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-30"
+                  },
+                  {
+                      "id":  "7702299256983506210",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "告别PPT感！Grok Bot + Codex + Remotion审美实操",
+                      "author":  "相旭有想",
+                      "url":  "https://www.douyin.com/video/7702299256983506210",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-30"
+                  },
+                  {
+                      "id":  "7702016480720202466",
+                      "kind":  "视频",
+                      "subtopic":  "工具/提示词",
+                      "title":  "DeepSeek新模型1017实测",
+                      "author":  "好吧是我猫饭了",
+                      "url":  "https://www.douyin.com/video/7702016480720202466",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-29"
+                  },
+                  {
+                      "id":  "7701769895377819785",
+                      "kind":  "图文",
+                      "subtopic":  "Agent/编程",
+                      "title":  "再也不用微信传文件了（GitHub开源工具）",
+                      "author":  "西兰花费算力",
+                      "url":  "https://www.douyin.com/note/7701769895377819785",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-29"
+                  },
+                  {
+                      "id":  "7701353440111337307",
+                      "kind":  "图文",
+                      "subtopic":  "Agent/编程",
+                      "title":  "AI日记（GitHub/对话记录）",
+                      "author":  "西兰花费算力",
+                      "url":  "https://www.douyin.com/note/7701353440111337307",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-27"
+                  },
+                  {
+                      "id":  "7700658630564012153",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "懒人魔改pi（Lancer v0.0.1多模型协同）",
+                      "author":  "吃啥呢？给我掰点",
+                      "url":  "https://www.douyin.com/video/7700658630564012153",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-26"
+                  },
+                  {
+                      "id":  "7700093372661204367",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "如何让GrokBot用上Codex闲置额度24小时打工",
+                      "author":  "Keith今日休息吗",
+                      "url":  "https://www.douyin.com/video/7700093372661204367",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-24"
+                  },
+                  {
+                      "id":  "7699496867210555067",
+                      "kind":  "图文",
+                      "subtopic":  "Agent/编程",
+                      "title":  "下载量前十Skill排行榜",
+                      "author":  "勺子讲AI",
+                      "url":  "https://www.douyin.com/note/7699496867210555067",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-22"
+                  },
+                  {
+                      "id":  "7699037304321828345",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "李世民AI历史科普",
+                      "author":  "Mythos",
+                      "url":  "https://www.douyin.com/video/7699037304321828345",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-21"
+                  },
+                  {
+                      "id":  "7698791762064492671",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "一句话生成vibe知识大赏视频",
+                      "author":  "Hit的 AI 进化论",
+                      "url":  "https://www.douyin.com/video/7698791762064492671",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-21"
+                  },
+                  {
+                      "id":  "7697506499215609123",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "Claude Code让普通Claude显得很笨：8个桌面实操演示",
+                      "author":  "马丁没有早晨",
+                      "url":  "https://www.douyin.com/video/7697506499215609123",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-17"
+                  },
+                  {
+                      "id":  "7697166361839094858",
+                      "kind":  "图文",
+                      "subtopic":  "Agent/编程",
+                      "title":  "我的GitHub开源项目Star数破10万+",
+                      "author":  "花叔",
+                      "url":  "https://www.douyin.com/note/7697166361839094858",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-16"
+                  },
+                  {
+                      "id":  "7696834802451877160",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "《悟与空》（即梦AI）",
+                      "author":  "我们来自月球",
+                      "url":  "https://www.douyin.com/video/7696834802451877160",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-15"
+                  },
+                  {
+                      "id":  "7696459362251853071",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "AI时代全新视频格式 .motion 来了（Codex/Claude）",
+                      "author":  "阿杜Next",
+                      "url":  "https://www.douyin.com/video/7696459362251853071",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-14"
+                  },
+                  {
+                      "id":  "7694590444780408064",
+                      "kind":  "视频",
+                      "subtopic":  "Agent/编程",
+                      "title":  "开源追番工具kazumi免费教程",
+                      "author":  "一个哒咘劉",
+                      "url":  "https://www.douyin.com/video/7694590444780408064",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-09"
+                  },
+                  {
+                      "id":  "7694557992460586255",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "咒术回战猫咪AI二创",
+                      "author":  "Biu",
+                      "url":  "https://www.douyin.com/video/7694557992460586255",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-09"
+                  },
+                  {
+                      "id":  "7694254562244365631",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "《猪的家中空无一物》（AI制作）",
+                      "author":  "JuJu某猪",
+                      "url":  "https://www.douyin.com/video/7694254562244365631",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-08"
+                  },
+                  {
+                      "id":  "7694156290381155634",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "自制《火烧黑风山》01集（LibTV）",
+                      "author":  "玄机动画",
+                      "url":  "https://www.douyin.com/video/7694156290381155634",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-08"
+                  },
+                  {
+                      "id":  "7693962649326980378",
+                      "kind":  "视频",
+                      "subtopic":  "生图/视频",
+                      "title":  "AI历史时刻《数风流人物》（cineart）",
+                      "author":  "长鲸与猫爪",
+                      "url":  "https://www.douyin.com/video/7693962649326980378",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-08"
+                  },
+                  {
+                      "id":  "7693927901669952795",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "《老一辈的节俭》第1、2集（AI搞笑视频）",
+                      "author":  "赵星星的AI小剧场",
+                      "url":  "https://www.douyin.com/video/7693927901669952795",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-07"
+                  },
+                  {
+                      "id":  "7693129428390834682",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "粤语AI猫咪vlog",
+                      "author":  "西关喵少",
+                      "url":  "https://www.douyin.com/video/7693129428390834682",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-05"
+                  },
+                  {
+                      "id":  "7693094552013507891",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "《老一辈的节俭》第1、2集（AI搞笑视频）",
+                      "author":  "赵星星的AI小剧场",
+                      "url":  "https://www.douyin.com/video/7693094552013507891",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-05"
+                  },
+                  {
+                      "id":  "7692873023291963558",
+                      "kind":  "视频",
+                      "subtopic":  "AI成片",
+                      "title":  "vibe知识大赏｜《重复》（Claude/伯努利原理）",
+                      "author":  "🇹.🇴.🇲",
+                      "url":  "https://www.douyin.com/video/7692873023291963558",
+                      "source":  "收藏·视频/图文",
+                      "pub_date":  "2026-10-05"
+                  }
+              ]
+}
