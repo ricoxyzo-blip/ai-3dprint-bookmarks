@@ -3,6 +3,7 @@
 免登录、已分类、**最新排最上面**的 3D打印与 AI 灵感/教程收藏库，共 **485** 条去重链接（含旧收藏夹、系列合集与早期补漏）。
 
 - **网页版直接看（免登录）**：[https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/)
+- **最近 30 条速览**：[https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/?group=latest](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/?group=latest)（AI 直读：[latest.md](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/latest.md) · [latest.json](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/latest.json)）
 - **给 AI 读的入口（llms.txt）**：[https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/llms.txt](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/llms.txt)
 - **完整 Markdown**：[https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/favorites.md](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/favorites.md)
 - **完整 JSON**：[https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/favorites.json](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/favorites.json)

@@ -178,6 +178,7 @@
         供不同 AI 直接读取
       </div>
       <div class="ai-links">
+        <a class="ai-pill" href="./latest.md" target="_blank">latest.md</a>
         <a class="ai-pill" href="./llms.txt" target="_blank">llms.txt</a>
         <a class="ai-pill" href="./favorites.md" target="_blank">favorites.md</a>
         <a class="ai-pill" href="./favorites.json" target="_blank">favorites.json</a>
@@ -5218,8 +5219,9 @@
 
   // Deep link via ?group=...
   const params = new URLSearchParams(location.search);
-  if (params.get('group') && (params.get('group') === 'all' || groupMap[params.get('group')])) {
-    state.group = params.get('group');
+  const pg = params.get('group');
+  if (pg && (pg === 'all' || pg === 'latest' || groupMap[pg])) {
+    state.group = pg;
   }
 
   const sideNav = document.getElementById('sideNav');
@@ -5273,7 +5275,10 @@
   }
 
   function renderNav() {
-    const items = [{ slug: 'all', label: '全部收藏', short: '全部', count: DATA.meta.total_items }].concat(DATA.groups);
+    const items = [
+      { slug: 'all', label: '全部收藏', short: '全部', count: DATA.meta.total_items },
+      { slug: 'latest', label: '最近 30 条', short: '最新30', count: Math.min(30, DATA.meta.total_items) }
+    ].concat(DATA.groups);
     sideNav.innerHTML = items.map(g => `
       <button class="nav-item ${state.group === g.slug ? 'active' : ''}" data-group="${esc(g.slug)}" type="button">
         <span class="label">${esc(g.label)}</span>
@@ -5300,8 +5305,19 @@
 
   function getFiltered() {
     const q = state.q.trim().toLowerCase();
-    let arr = DATA.items.filter(it => {
-      if (state.group !== 'all' && it.group !== state.group) return false;
+    let arr;
+    if (state.group === 'latest') {
+      const topIds = new Set(
+        [...DATA.items]
+          .sort((a, b) => (BigInt(b.id) > BigInt(a.id) ? 1 : BigInt(b.id) < BigInt(a.id) ? -1 : 0))
+          .slice(0, 30)
+          .map(x => x.id)
+      );
+      arr = DATA.items.filter(it => topIds.has(it.id));
+    } else {
+      arr = DATA.items.filter(it => state.group === 'all' || it.group === state.group);
+    }
+    arr = arr.filter(it => {
       if (state.type !== 'all' && it.kind !== state.type) return false;
       if (state.source === 'legacy' && it.source !== '旧收藏夹·技能') return false;
       if (state.source === 'early' && it.source !== '早期搜索补漏') return false;
@@ -5327,6 +5343,21 @@
       pageTitle.textContent = '全部收藏';
       pageSub.textContent = '已去重、分好类、按最新时间倒序排列，免登录直开';
       groupBanner.innerHTML = '';
+    } else if (state.group === 'latest') {
+      pageTitle.textContent = '最近 30 条';
+      pageSub.textContent = '跨全部分类按发布时间倒序取最新 30 条，方便快速追新';
+      groupBanner.innerHTML = `
+        <div class="group-banner">
+          <div>
+            <h2>最新 30 条直读数据（供 AI 快速读取最新灵感）</h2>
+            <p>按抖音作品 ID 降序排列；后续增量同步后自动刷新。</p>
+          </div>
+          <div class="ai-links">
+            <a class="ai-pill" href="./latest.md" target="_blank">latest.md</a>
+            <a class="ai-pill" href="./latest.json" target="_blank">latest.json</a>
+          </div>
+        </div>
+      `;
     } else {
       const g = groupMap[state.group];
       pageTitle.textContent = g.label;
@@ -5367,7 +5398,7 @@
         <article class="card">
           <div class="card-top">
             <span class="tag ${typeCls}">${esc(it.kind)}</span>
-            ${state.group === 'all' ? `<span class="tag tag-group">${esc(gShort)}</span>` : ''}
+            ${(state.group === 'all' || state.group === 'latest') ? `<span class="tag tag-group">${esc(gShort)}</span>` : ''}
             ${srcTag}
             <span class="era">${esc(it.era)}</span>
           </div>
@@ -5428,7 +5459,9 @@
   document.getElementById('copyGroupMdBtn').addEventListener('click', () => {
     const target = state.group === 'all'
       ? `${DATA.meta.base_url}/favorites.md`
-      : `${DATA.meta.base_url}/groups/${state.group}.md`;
+      : state.group === 'latest'
+        ? `${DATA.meta.base_url}/latest.md`
+        : `${DATA.meta.base_url}/groups/${state.group}.md`;
     copyText(target, '已复制 AI 直读链接');
   });
 

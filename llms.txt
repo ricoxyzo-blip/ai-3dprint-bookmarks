@@ -3,9 +3,10 @@
 > Categorized, deduplicated, newest-first collection of 485 Douyin videos, notes, and series collections focused on 3D printing, CAD/3D modeling, AI Agents/Skills/MCP/VibeCoding, AI workflows, and AIGC. No login required.
 
 ## Recommended Entrypoints for AI Models
+- [Latest 30 items (Markdown)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/latest.md) | [JSON](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/latest.json): Quick slice of the 30 newest items across all groups.
 - [Full JSON dataset](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/favorites.json): Structured JSON with `meta`, `groups[]`, and `items[]` (`id`, `kind`, `group`, `title`, `author`, `url`, `source`, `era`), sorted newest-first.
 - [Full Markdown catalog](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/favorites.md): All 485 entries grouped into 10 categories, newest-first.
-- [Interactive Web Reader](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/): Browser view with search and category filtering (zero login).
+- [Interactive Web Reader](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/): Browser view with search, category filtering, and a Latest-30 view (`?group=latest`).
 
 ## Category Slices (fetch only what you need)
 - [AI + 3D 跨界建模与打印 (28)](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-3d-crossover.md) | [JSON](https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/groups/ai-3d-crossover.json): GPT/Gemini/Claude/Astra/Codex 驱动 Blender/SW/Creo/SU/ZBrush、BlenderMCP、AI 生成 3D 优化与世界模型
