@@ -1,0 +1,192 @@
+{
+    "meta":  {
+                 "group":  "3d-generators-tools",
+                 "label":  "3D打印 · 生成器与效率工具",
+                 "description":  "影子灯/收纳盒/干燥盒/拼图/地图生成器、自动摆盘、拓竹助手、Lumina 叠色、BumpMesh 与离线工具",
+                 "count":  20,
+                 "sort_order":  "newest_first (douyin_id_desc)",
+                 "updated_at":  "2026-12-25"
+             },
+    "items":  [
+                  {
+                      "id":  "7719397371150454031",
+                      "kind":  "视频",
+                      "title":  "免费开源影子灯生成器（跨境爆品开源工具）",
+                      "author":  "墨方造物",
+                      "url":  "https://www.douyin.com/video/7719397371150454031",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7715390647720883343",
+                      "kind":  "视频",
+                      "title":  "3D打印人必备的宝藏工具（MW模型 DuttyFrutty）",
+                      "author":  "大浪3D打印社",
+                      "url":  "https://www.douyin.com/video/7715390647720883343",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7712514664931937587",
+                      "kind":  "视频",
+                      "title":  "3D打印自动摆盘工具，解放双手免费开源",
+                      "author":  "墨方造物",
+                      "url":  "https://www.douyin.com/video/7712514664931937587",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7712123099207185137",
+                      "kind":  "视频",
+                      "title":  "找不到合适尺寸的干燥盒？拖一拖就生成（耗材干燥盒生成器）",
+                      "author":  "Jason AI观察",
+                      "url":  "https://www.douyin.com/video/7712123099207185137",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7712031109747899106",
+                      "kind":  "视频",
+                      "title":  "我把纽约搬到了画框里🖼️3D打印纽约（touchcity网页）",
+                      "author":  "这里是柚子！",
+                      "url":  "https://www.douyin.com/video/7712031109747899106",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7705129259253108006",
+                      "kind":  "视频",
+                      "title":  "22盘散件，8盘排好，多色打印不用再一件件摆（拓竹助手多色摆盘）",
+                      "author":  "骇客鸭鸭NO.7",
+                      "url":  "https://www.douyin.com/video/7705129259253108006",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7703413824409308470",
+                      "kind":  "视频",
+                      "title":  "自制离线生成器，实现3D打印拼图自由",
+                      "author":  "小鱼爱打印",
+                      "url":  "https://www.douyin.com/video/7703413824409308470",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7691953870708165938",
+                      "kind":  "视频",
+                      "title":  "DIY收纳盒生成器",
+                      "author":  "墨方造物",
+                      "url":  "https://www.douyin.com/video/7691953870708165938",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7682666560204393734",
+                      "kind":  "视频",
+                      "title":  "告别手动摆盘！拓竹助手1.1更新｜紧凑拼盘自动排版",
+                      "author":  "骇客鸭鸭NO.7",
+                      "url":  "https://www.douyin.com/video/7682666560204393734",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7671520250130696165",
+                      "kind":  "视频",
+                      "title":  "万物皆可变Q弹，3d打印弹簧切刀开源和教程（切片布尔/对齐）",
+                      "author":  "科创陈老师",
+                      "url":  "https://www.douyin.com/video/7671520250130696165",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7667183416345005318",
+                      "kind":  "视频",
+                      "title":  "【教程】基于G-code代码生成任意场景的延时摄影",
+                      "author":  "蟑螂恶霸Cobrander",
+                      "url":  "https://www.douyin.com/video/7667183416345005318",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7665598331158088996",
+                      "kind":  "视频",
+                      "title":  "叠色软件Lumina 2.0怎么玩-快速展示（拓竹p2s）",
+                      "author":  "外_道",
+                      "url":  "https://www.douyin.com/video/7665598331158088996",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7662687617258999075",
+                      "kind":  "视频",
+                      "title":  "超火的3D打印延时动画制作流程",
+                      "author":  "蟑螂恶霸Cobrander",
+                      "url":  "https://www.douyin.com/video/7662687617258999075",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7662621018184791461",
+                      "kind":  "视频",
+                      "title":  "用agent vibecoding光影灯生成器进度：98％",
+                      "author":  "李玉AI",
+                      "url":  "https://www.douyin.com/video/7662621018184791461",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7661936172897209615",
+                      "kind":  "视频",
+                      "title":  "超好用的BumpMesh纹理生成工具迎来重大更新（stl/3mf）",
+                      "author":  "南极熊3D打印",
+                      "url":  "https://www.douyin.com/video/7661936172897209615",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7657903002515097514",
+                      "kind":  "视频",
+                      "title":  "本地运行的3D地图生成工具：TopoTile Studio / 3D地图工坊",
+                      "author":  "文水十",
+                      "url":  "https://www.douyin.com/video/7657903002515097514",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7653351859767315754",
+                      "kind":  "视频",
+                      "title":  "旋转穿越解压玩具生成器",
+                      "author":  "墨方造物",
+                      "url":  "https://www.douyin.com/video/7653351859767315754",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7653026952017612075",
+                      "kind":  "视频",
+                      "title":  "不会建模，万物皆可旋转：旋转生成器",
+                      "author":  "墨方造物",
+                      "url":  "https://www.douyin.com/video/7653026952017612075",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7651868437802798387",
+                      "kind":  "视频",
+                      "title":  "掐丝珐琅生成器",
+                      "author":  "墨方造物",
+                      "url":  "https://www.douyin.com/video/7651868437802798387",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7651629238924351845",
+                      "kind":  "视频",
+                      "title":  "我用agent做了一款投影灯影子灯一键生成器！",
+                      "author":  "李玉AI",
+                      "url":  "https://www.douyin.com/video/7651629238924351845",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  }
+              ]
+}

@@ -1,0 +1,264 @@
+{
+    "meta":  {
+                 "group":  "ai-3d-crossover",
+                 "label":  "AI + 3D 跨界建模与打印",
+                 "description":  "GPT/Gemini/Claude/Astra/Codex 驱动 Blender/SW/Creo/SU/ZBrush、BlenderMCP、AI 生成 3D 优化与世界模型",
+                 "count":  28,
+                 "sort_order":  "newest_first (douyin_id_desc)",
+                 "updated_at":  "2026-12-25"
+             },
+    "items":  [
+                  {
+                      "id":  "7722786336629194489",
+                      "kind":  "图文",
+                      "title":  "有了GPT的3D打印要起飞啦（codex/astra6.3/3d打印/gpt6.3）",
+                      "author":  "公共艺术3d印刻视界",
+                      "url":  "https://www.douyin.com/note/7722786336629194489",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7722358295596781155",
+                      "kind":  "视频",
+                      "title":  "一两天的工作量只需要几十分钟（3d模型制作/GPT6.3/creo/3D建模）",
+                      "author":  "金艺设计",
+                      "url":  "https://www.douyin.com/video/7722358295596781155",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7721943681342785273",
+                      "kind":  "图文",
+                      "title":  "天才建模师要陨落了（GPT/二次元建模/知更鸟）",
+                      "author":  "骇客鸭鸭NO.7",
+                      "url":  "https://www.douyin.com/note/7721943681342785273",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7718798211812670437",
+                      "kind":  "视频",
+                      "title":  "Astra6.3一句话做完了两款手办（Blender建模提示词）",
+                      "author":  "张大山l",
+                      "url":  "https://www.douyin.com/video/7718798211812670437",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7713913278687451306",
+                      "kind":  "视频",
+                      "title":  "AI模型优化邪修技巧经验总结（AI生成3D模型后处理/3D打印）",
+                      "author":  "AI Token",
+                      "url":  "https://www.douyin.com/video/7713913278687451306",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7711688567437216379",
+                      "kind":  "视频",
+                      "title":  "Gemini4+SW自动绘制三维模型（SolidWorks建模）",
+                      "author":  "极简AI（4%）",
+                      "url":  "https://www.douyin.com/video/7711688567437216379",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7707350675037998374",
+                      "kind":  "视频",
+                      "title":  "李飞飞World Labs发布Atlas世界模型正式版",
+                      "author":  "养猪科学家",
+                      "url":  "https://www.douyin.com/video/7707350675037998374",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7707116681105116442",
+                      "kind":  "视频",
+                      "title":  "当ChatGPT接上3d打印机……（拓竹x2d）",
+                      "author":  "阿方EricFang",
+                      "url":  "https://www.douyin.com/video/7707116681105116442",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7683577736535644800",
+                      "kind":  "视频",
+                      "title":  "3分钟生成一个能互动的3d建筑工地（Three.js/WebGL2）",
+                      "author":  "是不才",
+                      "url":  "https://www.douyin.com/video/7683577736535644800",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7683366969282467307",
+                      "kind":  "视频",
+                      "title":  "codex+su自动建模skill测评（SketchUp建模）",
+                      "author":  "我不是酒鬼",
+                      "url":  "https://www.douyin.com/video/7683366969282467307",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7682992872190559409",
+                      "kind":  "视频",
+                      "title":  "模拟城市小镇模型（astra/chatgpt）",
+                      "author":  "財神爺_BryLin",
+                      "url":  "https://www.douyin.com/video/7682992872190559409",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7677779160261979129",
+                      "kind":  "视频",
+                      "title":  "用img2threejs Skill给手机做实时同步3D分身",
+                      "author":  "会飞的内森",
+                      "url":  "https://www.douyin.com/video/7677779160261979129",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7659356175359550961",
+                      "kind":  "视频",
+                      "title":  "用AI(Codex)做了套开源LibTV 3D导演台",
+                      "author":  "极光",
+                      "url":  "https://www.douyin.com/video/7659356175359550961",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7656011584137628133",
+                      "kind":  "视频",
+                      "title":  "我用智能体做了自动建模上传的skill🤖",
+                      "author":  "李玉AI",
+                      "url":  "https://www.douyin.com/video/7656011584137628133",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7652226643780859590",
+                      "kind":  "视频",
+                      "title":  "vibe coding新作：不用切片，纯gpt生成g代码的非平面打印方式",
+                      "author":  "HuiiiiiiFly",
+                      "url":  "https://www.douyin.com/video/7652226643780859590",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7648659577462244795",
+                      "kind":  "视频",
+                      "title":  "加建模Skill的Codex直接控制SketchUp生成草模",
+                      "author":  "建築賈_ArchJIA",
+                      "url":  "https://www.douyin.com/video/7648659577462244795",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7647871738822266122",
+                      "kind":  "视频",
+                      "title":  "AI辅助建模全流程（zbrush）",
+                      "author":  "地精今天建模了吗",
+                      "url":  "https://www.douyin.com/video/7647871738822266122",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7647534893190106411",
+                      "kind":  "视频",
+                      "title":  "妙用3D世界模型搞AI短剧创作，结束抽卡时代",
+                      "author":  "赛文乔伊",
+                      "url":  "https://www.douyin.com/video/7647534893190106411",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7644107360411127040",
+                      "kind":  "视频",
+                      "title":  "【教程】AI+3D打印做怪兽收纳盒",
+                      "author":  "村民刘大才",
+                      "url":  "https://www.douyin.com/video/7644107360411127040",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7633760022854597706",
+                      "kind":  "视频",
+                      "title":  "草图理解与3D建模珠宝/工艺品",
+                      "author":  "奇境子-深圳巨石文化创意",
+                      "url":  "https://www.douyin.com/video/7633760022854597706",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7628920200733216034",
+                      "kind":  "视频",
+                      "title":  "人工创意+AI辅助设计+3D建模/制作",
+                      "author":  "村民刘大才",
+                      "url":  "https://www.douyin.com/video/7628920200733216034",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7627509907503189290",
+                      "kind":  "视频",
+                      "title":  "开源BlenderMCP：将Blender与Claude连接，一句话3D建模",
+                      "author":  "禾苗",
+                      "url":  "https://www.douyin.com/video/7627509907503189290",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7621479314214620462",
+                      "kind":  "视频",
+                      "title":  "【爆款拆解】产品级投影灯的制作流程（hitem3d/Makerworld）",
+                      "author":  "蟑螂恶霸Cobrander",
+                      "url":  "https://www.douyin.com/video/7621479314214620462",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7613816611853667634",
+                      "kind":  "视频",
+                      "title":  "AI建模+Blender：3D打印的最后一道门槛消失了！ #ai建模 #blender #3d打印 #爱乐酷cc2 #nexprint",
+                      "author":  "太阳鸽鸽",
+                      "url":  "https://www.douyin.com/video/7613816611853667634",
+                      "source":  "早期搜索补漏",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7606702553941822739",
+                      "kind":  "视频",
+                      "title":  "Gemini3 Deep Think 工程建模实测（拓竹H2C）",
+                      "author":  "天桥底下一书童",
+                      "url":  "https://www.douyin.com/video/7606702553941822739",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7578446317828660148",
+                      "kind":  "视频",
+                      "title":  "AI接轨3D打印之《猫和老鼠》汤姆变成小板凳 #AI #3d打印作品 #玩具 #猫和老鼠 #制作过程",
+                      "author":  "小贤Ai",
+                      "url":  "https://www.douyin.com/video/7578446317828660148",
+                      "source":  "早期搜索补漏",
+                      "era":  "2025"
+                  },
+                  {
+                      "id":  "7547680246049328435",
+                      "kind":  "视频",
+                      "title":  "油管做开源仿生机械的Will Cogley来抖音报到！仿生机械头、机械眼、机械手 #机器人 #ai新星计划",
+                      "author":  "WillCogley",
+                      "url":  "https://www.douyin.com/video/7547680246049328435",
+                      "source":  "早期搜索补漏",
+                      "era":  "2025"
+                  },
+                  {
+                      "id":  "7215253981369486650",
+                      "kind":  "视频",
+                      "title":  "Blender正式接入GPT模型，能用嘴巴建模了！！（AI建模/Blender）",
+                      "author":  "熙沐 Ximu",
+                      "url":  "https://www.douyin.com/video/7215253981369486650",
+                      "source":  "旧收藏夹·技能",
+                      "era":  "2023–2024 旧收藏"
+                  }
+              ]
+}

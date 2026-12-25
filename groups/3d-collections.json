@@ -1,0 +1,93 @@
+{
+    "meta":  {
+                 "group":  "3d-collections",
+                 "label":  "精选合集 · 3D打印与建模",
+                 "description":  "系列更新的 3D打印图纸、创意分享、AI 建模与 Fusion360 教学合集（共 9 个）",
+                 "count":  9,
+                 "sort_order":  "newest_first (douyin_id_desc)",
+                 "updated_at":  "2026-12-25"
+             },
+    "items":  [
+                  {
+                      "id":  "7686360370479958043",
+                      "kind":  "合集",
+                      "title":  "AI到3D模型观察（更新至7集，6.0万播放）",
+                      "author":  "系列合集",
+                      "url":  "https://www.douyin.com/collection/7686360370479958043/1",
+                      "source":  "收藏合集",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7674976457122940955",
+                      "kind":  "合集",
+                      "title":  "自驾带着3D打印机边走边造（更新至12集，236.5万播放）",
+                      "author":  "系列合集",
+                      "url":  "https://www.douyin.com/collection/7674976457122940955/1",
+                      "source":  "收藏合集",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7654638233431345203",
+                      "kind":  "合集",
+                      "title":  "3D打印图纸分享（FDM）（更新至136集，692.1万播放）",
+                      "author":  "系列合集",
+                      "url":  "https://www.douyin.com/collection/7654638233431345203/1",
+                      "source":  "收藏合集",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7647332815553759267",
+                      "kind":  "合集",
+                      "title":  "100个3D打印技能提升合集（更新至8集，66.3万播放）",
+                      "author":  "系列合集",
+                      "url":  "https://www.douyin.com/collection/7647332815553759267/1",
+                      "source":  "收藏合集",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7646679987298404392",
+                      "kind":  "合集",
+                      "title":  "分享1000个优质3D打印模型（更新至43集，190.0万播放）",
+                      "author":  "系列合集",
+                      "url":  "https://www.douyin.com/collection/7646679987298404392/1",
+                      "source":  "收藏合集",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7636360863175968811",
+                      "kind":  "合集",
+                      "title":  "工程ai建模（更新至11集，95.3万播放）",
+                      "author":  "系列合集",
+                      "url":  "https://www.douyin.com/collection/7636360863175968811/1",
+                      "source":  "收藏合集",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7630797168852338729",
+                      "kind":  "合集",
+                      "title":  "3D打印创意分享（更新至22集，272.6万播放）",
+                      "author":  "系列合集",
+                      "url":  "https://www.douyin.com/collection/7630797168852338729/1",
+                      "source":  "收藏合集",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7561680775528056882",
+                      "kind":  "合集",
+                      "title":  "fusion360建模（更新至38集，156.7万播放）",
+                      "author":  "系列合集",
+                      "url":  "https://www.douyin.com/collection/7561680775528056882/1",
+                      "source":  "收藏合集",
+                      "era":  "2025"
+                  },
+                  {
+                      "id":  "7536074206505601034",
+                      "kind":  "合集",
+                      "title":  "AI+3D打印=？（更新至35集，240.1万播放）",
+                      "author":  "系列合集",
+                      "url":  "https://www.douyin.com/collection/7536074206505601034/1",
+                      "source":  "收藏合集",
+                      "era":  "2025"
+                  }
+              ]
+}

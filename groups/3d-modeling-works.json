@@ -1,0 +1,633 @@
+{
+    "meta":  {
+                 "group":  "3d-modeling-works",
+                 "label":  "3D打印 · 建模教程与结构作品",
+                 "description":  "Fusion360/Shapr3D/Blender 建模、卡扣/铰链/齿轮/结构件、实用收纳、创意玩具、模型图纸与开源机械",
+                 "count":  69,
+                 "sort_order":  "newest_first (douyin_id_desc)",
+                 "updated_at":  "2026-12-25"
+             },
+    "items":  [
+                  {
+                      "id":  "7717878284599466600",
+                      "kind":  "视频",
+                      "title":  "3D打印纸箱封口 自己做个收纳箱（MW作者Holzwurm）",
+                      "author":  "大浪3D打印社",
+                      "url":  "https://www.douyin.com/video/7717878284599466600",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7716859477361823030",
+                      "kind":  "视频",
+                      "title":  "难道你不需要一个蓝人的陪伴嘛？（拓竹创意台灯）",
+                      "author":  "周可可的精神世界",
+                      "url":  "https://www.douyin.com/video/7716859477361823030",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7715021259868500345",
+                      "kind":  "视频",
+                      "title":  "挑战DIY小玩具100天（87/100）圣诞礼盒",
+                      "author":  "Zeroco Studio",
+                      "url":  "https://www.douyin.com/video/7715021259868500345",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7713433554805476643",
+                      "kind":  "视频",
+                      "title":  "眼睛会动的不倒翁（MakerWorld ID：3311244）",
+                      "author":  "没谱青年",
+                      "url":  "https://www.douyin.com/video/7713433554805476643",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7713194373994925346",
+                      "kind":  "视频",
+                      "title":  "十款游戏书（3D打印定制）",
+                      "author":  "LUMOS造物",
+                      "url":  "https://www.douyin.com/video/7713194373994925346",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7712675649761030565",
+                      "kind":  "视频",
+                      "title":  "深灰款vault工具箱",
+                      "author":  "ussa_design",
+                      "url":  "https://www.douyin.com/video/7712675649761030565",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7712536203003223395",
+                      "kind":  "视频",
+                      "title":  "用3D打印发明快拆包装结构",
+                      "author":  "设计师 钱畅JACO",
+                      "url":  "https://www.douyin.com/video/7712536203003223395",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7708347443658953145",
+                      "kind":  "视频",
+                      "title":  "我也拥有了奶酪化妆刷收纳盒（MakerWorld）",
+                      "author":  "不吃鸭梨",
+                      "url":  "https://www.douyin.com/video/7708347443658953145",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7708081014064696627",
+                      "kind":  "视频",
+                      "title":  "「3D打印」050 热成型压机组装过程（MW众筹项目）",
+                      "author":  "瑪爾獅",
+                      "url":  "https://www.douyin.com/video/7708081014064696627",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7708079694243056906",
+                      "kind":  "视频",
+                      "title":  "「3D打印」049 圣诞热成型第二啪",
+                      "author":  "瑪爾獅",
+                      "url":  "https://www.douyin.com/video/7708079694243056906",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7707274362516163878",
+                      "kind":  "视频",
+                      "title":  "「3D打印」048 圣诞模具热成型合集",
+                      "author":  "瑪爾獅",
+                      "url":  "https://www.douyin.com/video/7707274362516163878",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7706970504258686234",
+                      "kind":  "视频",
+                      "title":  "3D打印实用挂钩设计分享",
+                      "author":  "吃穿住行玩",
+                      "url":  "https://www.douyin.com/video/7706970504258686234",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7685672614295063842",
+                      "kind":  "视频",
+                      "title":  "3D打印这波又整新活了",
+                      "author":  "壹物智造",
+                      "url":  "https://www.douyin.com/video/7685672614295063842",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7679071075384298762",
+                      "kind":  "视频",
+                      "title":  "裸辞自驾扛着3D打印机造开封千年铁塔",
+                      "author":  "Hands3DLab",
+                      "url":  "https://www.douyin.com/video/7679071075384298762",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7678305163409809275",
+                      "kind":  "视频",
+                      "title":  "Fusion360带旋转卡扣圆形盒子建模教程",
+                      "author":  "大河之剑（3d建模｜造物）",
+                      "url":  "https://www.douyin.com/video/7678305163409809275",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7677303766902705454",
+                      "kind":  "视频",
+                      "title":  "3D打印解压玩具：意面机玩具",
+                      "author":  "小新爱看蜡笔小新",
+                      "url":  "https://www.douyin.com/video/7677303766902705454",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7675314564007296674",
+                      "kind":  "视频",
+                      "title":  "星际穿越 卡冈图雅 黑洞 3D打印DIY",
+                      "author":  "辉的造物工坊",
+                      "url":  "https://www.douyin.com/video/7675314564007296674",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7673562851340404465",
+                      "kind":  "视频",
+                      "title":  "高达加灯组的简易方案（3D打印一米高达）",
+                      "author":  "OU今日又炒面",
+                      "url":  "https://www.douyin.com/video/7673562851340404465",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7673108397809618228",
+                      "kind":  "视频",
+                      "title":  "桌面具身智能机器人大开源（陆吾智能四足/平衡/机械臂）",
+                      "author":  "ZeroTau Lab",
+                      "url":  "https://www.douyin.com/video/7673108397809618228",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7668642008302406912",
+                      "kind":  "视频",
+                      "title":  "打印肌肉?画条线就能拆模型？Blender这3个插件有点东西",
+                      "author":  "CG快爆",
+                      "url":  "https://www.douyin.com/video/7668642008302406912",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7668261353288145337",
+                      "kind":  "图文",
+                      "title":  "照片转rhino等距模型后的8种趣味玩法",
+                      "author":  "AidMaster图灵",
+                      "url":  "https://www.douyin.com/note/7668261353288145337",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7667507042945160186",
+                      "kind":  "视频",
+                      "title":  "Fusion360旋转卡扣建模教程",
+                      "author":  "大河之剑（3d建模｜造物）",
+                      "url":  "https://www.douyin.com/video/7667507042945160186",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7664202515218552315",
+                      "kind":  "视频",
+                      "title":  "四眼小怪兽的诞生过程 包装篇（DIY/3D打印/AI）",
+                      "author":  "RANY+",
+                      "url":  "https://www.douyin.com/video/7664202515218552315",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7663892770440031075",
+                      "kind":  "视频",
+                      "title":  "150小时x2d底座DIY组装详细过程（抽拉式竹屎盒/冷打板收纳）",
+                      "author":  "小龙猫的大龙猫",
+                      "url":  "https://www.douyin.com/video/7663892770440031075",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7663794402539687194",
+                      "kind":  "视频",
+                      "title":  "浙江省博物馆透明3D数字修复全流程",
+                      "author":  "醒狮数字缮物",
+                      "url":  "https://www.douyin.com/video/7663794402539687194",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7662326157719360948",
+                      "kind":  "视频",
+                      "title":  "记录3D打印过程（拓竹）",
+                      "author":  "六六3D 实验室",
+                      "url":  "https://www.douyin.com/video/7662326157719360948",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7662324563326632186",
+                      "kind":  "图文",
+                      "title":  "3D打印-钢铁侠（夜光耗材/彩多屋PLA）",
+                      "author":  "温水煮青蛙",
+                      "url":  "https://www.douyin.com/note/7662324563326632186",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7660870009984758650",
+                      "kind":  "视频",
+                      "title":  "Fusion360一体打印铰链合页建模教程",
+                      "author":  "大河之剑（3d建模｜造物）",
+                      "url":  "https://www.douyin.com/video/7660870009984758650",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7660145157005692211",
+                      "kind":  "视频",
+                      "title":  "3D打印可活动限位卡扣与机械关节结构设计",
+                      "author":  "xinqin产品小白",
+                      "url":  "https://www.douyin.com/video/7660145157005692211",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7656040777612643599",
+                      "kind":  "视频",
+                      "title":  "用拼豆做世界杯升降餐桌（#3D打印）",
+                      "author":  "雅杰不加班",
+                      "url":  "https://www.douyin.com/video/7656040777612643599",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7655900912455806706",
+                      "kind":  "视频",
+                      "title":  "新款机械章鱼3d打印模型（MatMire_Makes）",
+                      "author":  "1000000份图纸收藏家",
+                      "url":  "https://www.douyin.com/video/7655900912455806706",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7655597270045816802",
+                      "kind":  "视频",
+                      "title":  "自制pingu吊灯（3d打印）",
+                      "author":  "长腿锅巴",
+                      "url":  "https://www.douyin.com/video/7655597270045816802",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7655521720426847945",
+                      "kind":  "视频",
+                      "title":  "蜘蛛侠3d打印立体画图纸分享（yosh studios，3mf/stl）",
+                      "author":  "1000000份图纸收藏家",
+                      "url":  "https://www.douyin.com/video/7655521720426847945",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7654996804009918331",
+                      "kind":  "视频",
+                      "title":  "蜘蛛侠✖️3D漫画封面",
+                      "author":  "超人会飞",
+                      "url":  "https://www.douyin.com/video/7654996804009918331",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7654130044441034993",
+                      "kind":  "视频",
+                      "title":  "3D打印|复古小电视手办展示盒（建模→组装全过程）",
+                      "author":  "Alpha造物匠",
+                      "url":  "https://www.douyin.com/video/7654130044441034993",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7653461125593304326",
+                      "kind":  "视频",
+                      "title":  "3D打印组装神器架埋植热熔枪",
+                      "author":  "霍教练的AI科创日记",
+                      "url":  "https://www.douyin.com/video/7653461125593304326",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7653459984428156273",
+                      "kind":  "图文",
+                      "title":  "3D打印线条小狗储物盒",
+                      "author":  "闲玩3D打印",
+                      "url":  "https://www.douyin.com/note/7653459984428156273",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7652763070120414491",
+                      "kind":  "视频",
+                      "title":  "把一支铅笔做成落地灯",
+                      "author":  "X20 Engine",
+                      "url":  "https://www.douyin.com/video/7652763070120414491",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7652361143448812965",
+                      "kind":  "视频",
+                      "title":  "Fusion360参数化建模教学｜全变量可控风扇扇叶",
+                      "author":  "科创陈老师",
+                      "url":  "https://www.douyin.com/video/7652361143448812965",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7651908138657206437",
+                      "kind":  "视频",
+                      "title":  "我把守护愿望的海星和珊瑚3D打印成了装饰画",
+                      "author":  "Gislet星屿流光",
+                      "url":  "https://www.douyin.com/video/7651908138657206437",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7651611352831064241",
+                      "kind":  "视频",
+                      "title":  "iPad用shapr3D从零建模18：奶酪手机支架",
+                      "author":  "指尖方寸",
+                      "url":  "https://www.douyin.com/video/7651611352831064241",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7651556991421683385",
+                      "kind":  "视频",
+                      "title":  "3D打印快速接头（风管/废气管/废水管）",
+                      "author":  "半善",
+                      "url":  "https://www.douyin.com/video/7651556991421683385",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7651492852879196325",
+                      "kind":  "视频",
+                      "title":  "iPad支架3D打印",
+                      "author":  "森林木院",
+                      "url":  "https://www.douyin.com/video/7651492852879196325",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7650431957188640750",
+                      "kind":  "视频",
+                      "title":  "3D打印复古街机开关面板",
+                      "author":  "东吉叔叔的奇妙屋",
+                      "url":  "https://www.douyin.com/video/7650431957188640750",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7650009981093892328",
+                      "kind":  "视频",
+                      "title":  "3D打印创意玩法（拓竹）",
+                      "author":  "六六3D 实验室",
+                      "url":  "https://www.douyin.com/video/7650009981093892328",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7648977245423340819",
+                      "kind":  "视频",
+                      "title":  "3D打印中国立体海拔地形拼图",
+                      "author":  "Axi",
+                      "url":  "https://www.douyin.com/video/7648977245423340819",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7648901327707180340",
+                      "kind":  "视频",
+                      "title":  "3D建模全流程：从设计到打印",
+                      "author":  "壹物智造",
+                      "url":  "https://www.douyin.com/video/7648901327707180340",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7648626650116115739",
+                      "kind":  "视频",
+                      "title":  "自己用铝型材做3D打印机架子",
+                      "author":  "手工大魔王",
+                      "url":  "https://www.douyin.com/video/7648626650116115739",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7647117695322105211",
+                      "kind":  "视频",
+                      "title":  "3d打印2级变速行星齿轮竹蜻蜓",
+                      "author":  "大河之剑（3d建模｜造物）",
+                      "url":  "https://www.douyin.com/video/7647117695322105211",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7644060825342288488",
+                      "kind":  "视频",
+                      "title":  "3D打印件像玻璃制品一样玩",
+                      "author":  "六六3D 实验室",
+                      "url":  "https://www.douyin.com/video/7644060825342288488",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7643763712280546598",
+                      "kind":  "视频",
+                      "title":  "闪铸Creator 5创意打印（ArtEleria模型）",
+                      "author":  "FLASHFORGE闪铸3D打印",
+                      "url":  "https://www.douyin.com/video/7643763712280546598",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7642692257233046822",
+                      "kind":  "视频",
+                      "title":  "自己设计3D打印麦当劳充电站（酷态科10 ultra）",
+                      "author":  "张一桥",
+                      "url":  "https://www.douyin.com/video/7642692257233046822",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7642271751438864015",
+                      "kind":  "视频",
+                      "title":  "3D打印趣味结构",
+                      "author":  "六六3D 实验室",
+                      "url":  "https://www.douyin.com/video/7642271751438864015",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7641533065877081344",
+                      "kind":  "视频",
+                      "title":  "万能参数化模块化3D打印收纳系统（纵维立方KobraX）",
+                      "author":  "Owen来造",
+                      "url":  "https://www.douyin.com/video/7641533065877081344",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7638996390684740898",
+                      "kind":  "视频",
+                      "title":  "《丧尸清道夫》是如何拍出来的（Mx-Shell直播切片）",
+                      "author":  "Cactus",
+                      "url":  "https://www.douyin.com/video/7638996390684740898",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7638945703645437050",
+                      "kind":  "视频",
+                      "title":  "把水母打印在面料上做成画（拓竹）",
+                      "author":  "Gislet星屿流光",
+                      "url":  "https://www.douyin.com/video/7638945703645437050",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7638575445314914745",
+                      "kind":  "视频",
+                      "title":  "拉链结构发明与3D打印（拓竹）",
+                      "author":  "科学火箭叔",
+                      "url":  "https://www.douyin.com/video/7638575445314914745",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7638444402121166143",
+                      "kind":  "视频",
+                      "title":  "教你把屏幕里的东西变为现实（3D打印/建模）",
+                      "author":  "壹物智造",
+                      "url":  "https://www.douyin.com/video/7638444402121166143",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7636778724881462693",
+                      "kind":  "视频",
+                      "title":  "GB宝可梦黄盒子（拓竹P2S）",
+                      "author":  "☞ ken ☞ 汉",
+                      "url":  "https://www.douyin.com/video/7636778724881462693",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7636679036047084809",
+                      "kind":  "视频",
+                      "title":  "如何自定义3D打印按压键",
+                      "author":  "壹物智造",
+                      "url":  "https://www.douyin.com/video/7636679036047084809",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7632646972038533476",
+                      "kind":  "视频",
+                      "title":  "3d打印好物分享（新奇特玩具）",
+                      "author":  "ref",
+                      "url":  "https://www.douyin.com/video/7632646972038533476",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7629077328693382415",
+                      "kind":  "视频",
+                      "title":  "如何制作一个视错觉模型（Blender）",
+                      "author":  "*name",
+                      "url":  "https://www.douyin.com/video/7629077328693382415",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7628638989234496884",
+                      "kind":  "视频",
+                      "title":  "【fusion360建模】3D打印收纳盒",
+                      "author":  "狗熊不想掰棒子1024",
+                      "url":  "https://www.douyin.com/video/7628638989234496884",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7572813830527927942",
+                      "kind":  "视频",
+                      "title":  "背光看确实不错 #鬼灭之刃 #猗窝座 #3d打印 #拓竹3d打印机 #3d建模",
+                      "author":  "虾虾模型",
+                      "url":  "https://www.douyin.com/video/7572813830527927942",
+                      "source":  "早期搜索补漏",
+                      "era":  "2025"
+                  },
+                  {
+                      "id":  "7566563019762313125",
+                      "kind":  "视频",
+                      "title":  "0基础自学3D打印建模教程(2/5)（拓竹p2s/a1）",
+                      "author":  "万事屋小玩",
+                      "url":  "https://www.douyin.com/video/7566563019762313125",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2025"
+                  },
+                  {
+                      "id":  "7561096935835192618",
+                      "kind":  "视频",
+                      "title":  "当建模师拿到3D打印机（生活实用件DIY打印分享）#当我有了拓竹3D打印机 #拓竹P2S #3D打印",
+                      "author":  "疯景CrazyJN",
+                      "url":  "https://www.douyin.com/video/7561096935835192618",
+                      "source":  "早期搜索补漏",
+                      "era":  "2025"
+                  },
+                  {
+                      "id":  "7527944133915217195",
+                      "kind":  "视频",
+                      "title":  "Owen来造｜我给手机做了个NFC音乐吧台，便携工作站 #DIY #3D打印",
+                      "author":  "Owen来造",
+                      "url":  "https://www.douyin.com/video/7527944133915217195",
+                      "source":  "早期搜索补漏",
+                      "era":  "2025"
+                  },
+                  {
+                      "id":  "7524623330939276604",
+                      "kind":  "图文",
+                      "title":  "自己建模打印的奥斯汀major冠军奖杯 #3d打印 #模型 #cs #major #奥斯汀major冠军奖杯",
+                      "author":  "永生徒QWQ",
+                      "url":  "https://www.douyin.com/note/7524623330939276604",
+                      "source":  "早期搜索补漏",
+                      "era":  "2025"
+                  },
+                  {
+                      "id":  "7452664782601129273",
+                      "kind":  "视频",
+                      "title":  "把冰箱门上的酱料变成美食街（3d打印/diy）",
+                      "author":  "雅杰不加班",
+                      "url":  "https://www.douyin.com/video/7452664782601129273",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2025"
+                  }
+              ]
+}

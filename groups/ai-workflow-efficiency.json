@@ -1,0 +1,714 @@
+{
+    "meta":  {
+                 "group":  "ai-workflow-efficiency",
+                 "label":  "AI · 通用工具、提示词与效率工作流",
+                 "description":  "提示词心法、去 AI 味、Coze 扣子、数据抓取 Crawl4AI/Firecrawl、自媒体选题/剪辑/运营、大模型评测与订阅",
+                 "count":  78,
+                 "sort_order":  "newest_first (douyin_id_desc)",
+                 "updated_at":  "2026-12-25"
+             },
+    "items":  [
+                  {
+                      "id":  "7722690672259534089",
+                      "kind":  "视频",
+                      "title":  "如何治好AI味儿",
+                      "author":  "YAN（ai赚钱版）",
+                      "url":  "https://www.douyin.com/video/7722690672259534089",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7715773167368801563",
+                      "kind":  "视频",
+                      "title":  "让网页端Gemini直接操控你的本地文件",
+                      "author":  "破刃",
+                      "url":  "https://www.douyin.com/video/7715773167368801563",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7715696236287757595",
+                      "kind":  "视频",
+                      "title":  "Gemini Pro会员3个隐藏福利（Colab 200积分/AI Studio $10礼金等）",
+                      "author":  "AI道修-木子李",
+                      "url":  "https://www.douyin.com/video/7715696236287757595",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7710525896343506212",
+                      "kind":  "视频",
+                      "title":  "#AI",
+                      "author":  "Origo",
+                      "url":  "https://www.douyin.com/video/7710525896343506212",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7703770688003312950",
+                      "kind":  "图文",
+                      "title":  "用AI整理抖音评论区找选题思路",
+                      "author":  "Mr.一新先生•AI",
+                      "url":  "https://www.douyin.com/note/7703770688003312950",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7702360085695139107",
+                      "kind":  "视频",
+                      "title":  "4款免费Mac软件推荐（2026年10月）",
+                      "author":  "Mac_张",
+                      "url":  "https://www.douyin.com/video/7702360085695139107",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7702016480720202466",
+                      "kind":  "视频",
+                      "title":  "DeepSeek新模型1017实测",
+                      "author":  "好吧是我猫饭了",
+                      "url":  "https://www.douyin.com/video/7702016480720202466",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 近期"
+                  },
+                  {
+                      "id":  "7676127328488918326",
+                      "kind":  "图文",
+                      "title":  "3个方向去掉AI写稿的“机器味”",
+                      "author":  "ICE AI Studio",
+                      "url":  "https://www.douyin.com/note/7676127328488918326",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7676019007069780815",
+                      "kind":  "图文",
+                      "title":  "26年最值得收藏的AI提示词之一",
+                      "author":  "霖贝塔AI日记",
+                      "url":  "https://www.douyin.com/note/7676019007069780815",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7672833703168478479",
+                      "kind":  "视频",
+                      "title":  "AI写的文章一眼假？一键去除AI味儿",
+                      "author":  "AI拾天",
+                      "url":  "https://www.douyin.com/video/7672833703168478479",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7663786216567685603",
+                      "kind":  "视频",
+                      "title":  "SuperOPC灵感素材库介绍",
+                      "author":  "AI个体指南",
+                      "url":  "https://www.douyin.com/video/7663786216567685603",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7663199471609597190",
+                      "kind":  "视频",
+                      "title":  "Kimi K3（3万亿参数开源模型）发布",
+                      "author":  "Kimi 智能助手",
+                      "url":  "https://www.douyin.com/video/7663199471609597190",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7661877847627271462",
+                      "kind":  "视频",
+                      "title":  "Fable5 vs GPT Sol vs Claude 51分钟自主制作VOX风格视频",
+                      "author":  "陈与小金",
+                      "url":  "https://www.douyin.com/video/7661877847627271462",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7660454424338921061",
+                      "kind":  "视频",
+                      "title":  "一条封神的效率AI提示词",
+                      "author":  "留白 AI",
+                      "url":  "https://www.douyin.com/video/7660454424338921061",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7659313340270923008",
+                      "kind":  "图文",
+                      "title":  "每次跟AI聊完天记得问的2个问题（Claude/Sam Altman）",
+                      "author":  "数字生命卡兹克",
+                      "url":  "https://www.douyin.com/note/7659313340270923008",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7652587678101497458",
+                      "kind":  "视频",
+                      "title":  "制作文本动效Demo的AI网站推荐",
+                      "author":  "便便设计铺",
+                      "url":  "https://www.douyin.com/video/7652587678101497458",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7650037349753179434",
+                      "kind":  "视频",
+                      "title":  "把任何想造的东西变成完整方案的AI工具（外骨骼/DIY）",
+                      "author":  "微微辣不加班",
+                      "url":  "https://www.douyin.com/video/7650037349753179434",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 中期"
+                  },
+                  {
+                      "id":  "7649278316955946275",
+                      "kind":  "视频",
+                      "title":  "AI智能体时代一人自媒体跃迁复盘",
+                      "author":  "认知便利店M!",
+                      "url":  "https://www.douyin.com/video/7649278316955946275",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7647241031407154560",
+                      "kind":  "图文",
+                      "title":  "Source引擎初代Low-Poly风格照片Prompt",
+                      "author":  "Jasper",
+                      "url":  "https://www.douyin.com/note/7647241031407154560",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7645498751041178934",
+                      "kind":  "视频",
+                      "title":  "如何用AI生成孤独/宿命感及压迫感镜头画面（2条）",
+                      "author":  "小G-0202",
+                      "url":  "https://www.douyin.com/video/7645498751041178934",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7644845869564497190",
+                      "kind":  "图文",
+                      "title":  "高含金量通用提示词分享",
+                      "author":  "柚子科研室",
+                      "url":  "https://www.douyin.com/note/7644845869564497190",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7643317245548006691",
+                      "kind":  "视频",
+                      "title":  "如何用AI生成孤独/宿命感及压迫感镜头画面（2条）",
+                      "author":  "小G-0202",
+                      "url":  "https://www.douyin.com/video/7643317245548006691",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7643003600628757147",
+                      "kind":  "图文",
+                      "title":  "AIGC战术穿搭概念角色设计",
+                      "author":  "SomeWhale",
+                      "url":  "https://www.douyin.com/note/7643003600628757147",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7642887919082349028",
+                      "kind":  "视频",
+                      "title":  "什么叫真正与AI协作，而不是下任务",
+                      "author":  "瑶瑶",
+                      "url":  "https://www.douyin.com/video/7642887919082349028",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7641947691248880915",
+                      "kind":  "视频",
+                      "title":  "AIGC + Photoshop协同制作Low Poly风格教程",
+                      "author":  "ZIMM",
+                      "url":  "https://www.douyin.com/video/7641947691248880915",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7641825455943937142",
+                      "kind":  "图文",
+                      "title":  "Atomic Revue AI概念设计教程成图",
+                      "author":  "木辛",
+                      "url":  "https://www.douyin.com/note/7641825455943937142",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7641591386042666282",
+                      "kind":  "视频",
+                      "title":  "超十万人看过的AI粘土动画教程第3集（生视频与提示词模板）",
+                      "author":  "乔八万",
+                      "url":  "https://www.douyin.com/video/7641591386042666282",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7641417428673116799",
+                      "kind":  "视频",
+                      "title":  "AI邪修视频无痕去文字/字幕神器，及AI视频30+语种翻译（2条）",
+                      "author":  "OpenCutAI工具",
+                      "url":  "https://www.douyin.com/video/7641417428673116799",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7640827329316691619",
+                      "kind":  "视频",
+                      "title":  "未来风AI系统界面概念产品设计审美参考",
+                      "author":  "设计碎碎念",
+                      "url":  "https://www.douyin.com/video/7640827329316691619",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7639956837744526065",
+                      "kind":  "图文",
+                      "title":  "超简单AI像素粒子风配色转换教程",
+                      "author":  "我石头呢",
+                      "url":  "https://www.douyin.com/note/7639956837744526065",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7639686388052479258",
+                      "kind":  "视频",
+                      "title":  "国产爱死机AIGC提示词与皮克斯动画“焚诀”干货",
+                      "author":  "何止维",
+                      "url":  "https://www.douyin.com/video/7639686388052479258",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7639011168836855803",
+                      "kind":  "视频",
+                      "title":  "AI配音没感情？3步调出演员级真实感",
+                      "author":  "李一帆",
+                      "url":  "https://www.douyin.com/video/7639011168836855803",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7637766334687841577",
+                      "kind":  "图文",
+                      "title":  "角色说明书完整思路、迪特拉姆斯超拟物图标、角色到动作设计流程（3条）",
+                      "author":  "鹿言 aigc",
+                      "url":  "https://www.douyin.com/note/7637766334687841577",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7637473280537988395",
+                      "kind":  "视频",
+                      "title":  "如何快速提升AI角色的“演技”",
+                      "author":  "刺猬星球super-i",
+                      "url":  "https://www.douyin.com/video/7637473280537988395",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7637413768187727119",
+                      "kind":  "视频",
+                      "title":  "跨境电商停止带货抽卡的AI视频方案",
+                      "author":  "乐可聊AI",
+                      "url":  "https://www.douyin.com/video/7637413768187727119",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7637100975509399537",
+                      "kind":  "视频",
+                      "title":  "RunningHub (rhtv) AI视频操作免等待分享",
+                      "author":  "无情狗明",
+                      "url":  "https://www.douyin.com/video/7637100975509399537",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7637002789507386665",
+                      "kind":  "图文",
+                      "title":  "角色说明书完整思路、迪特拉姆斯超拟物图标、角色到动作设计流程（3条）",
+                      "author":  "鹿言 aigc",
+                      "url":  "https://www.douyin.com/note/7637002789507386665",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7636994327324077732",
+                      "kind":  "视频",
+                      "title":  "陈泽AI短剧大赛《曾经的王》",
+                      "author":  "黄桃肥波",
+                      "url":  "https://www.douyin.com/video/7636994327324077732",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7635603420203732278",
+                      "kind":  "视频",
+                      "title":  "越枯燥的AI任务越接近企业真实预算",
+                      "author":  "一只耍废的猫",
+                      "url":  "https://www.douyin.com/video/7635603420203732278",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7635282266801166565",
+                      "kind":  "视频",
+                      "title":  "Image2故事板直出视频 \u0026 动作拆解生成舞蹈教程（2条）",
+                      "author":  "Jac.key",
+                      "url":  "https://www.douyin.com/video/7635282266801166565",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7634411709164625381",
+                      "kind":  "视频",
+                      "title":  "Image2故事板直出视频 \u0026 动作拆解生成舞蹈教程（2条）",
+                      "author":  "Jac.key",
+                      "url":  "https://www.douyin.com/video/7634411709164625381",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7633739776470582257",
+                      "kind":  "图文",
+                      "title":  "如何让GPT-Image-2更落地",
+                      "author":  "我石头呢",
+                      "url":  "https://www.douyin.com/note/7633739776470582257",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7633125070038125830",
+                      "kind":  "视频",
+                      "title":  "完美复刻百万播放“少女与奶牛猫”AI视频完整流程",
+                      "author":  "浮空猫",
+                      "url":  "https://www.douyin.com/video/7633125070038125830",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7632079235066137871",
+                      "kind":  "视频",
+                      "title":  "GPT-5.5发布一分钟看懂",
+                      "author":  "阿朱星际漫步",
+                      "url":  "https://www.douyin.com/video/7632079235066137871",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7631930448541269605",
+                      "kind":  "视频",
+                      "title":  "AI创作浪潮计划史诗短片",
+                      "author":  "我的名字叫红",
+                      "url":  "https://www.douyin.com/video/7631930448541269605",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7631881444993797416",
+                      "kind":  "图文",
+                      "title":  "5分钟学会用AI制作歌曲（0乐理出曲）",
+                      "author":  "PixelHacker",
+                      "url":  "https://www.douyin.com/note/7631881444993797416",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7631508301109281649",
+                      "kind":  "视频",
+                      "title":  "不会还有人自己写提示词吧（AI辅助写Prompt）",
+                      "author":  "一枚小k",
+                      "url":  "https://www.douyin.com/video/7631508301109281649",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7631483596208901439",
+                      "kind":  "视频",
+                      "title":  "AI语音输入取代键盘（Typeless/闪电说/智谱AI输入法/秘塔回响）",
+                      "author":  "休康",
+                      "url":  "https://www.douyin.com/video/7631483596208901439",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7631231004384542949",
+                      "kind":  "视频",
+                      "title":  "专为设计师开发的AI集合性制图画布功能介绍",
+                      "author":  "陈诺-KAKA",
+                      "url":  "https://www.douyin.com/video/7631231004384542949",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7630667395077508587",
+                      "kind":  "视频",
+                      "title":  "油管/TikTok高潜力AI剪辑类型视频",
+                      "author":  "波波清醒了",
+                      "url":  "https://www.douyin.com/video/7630667395077508587",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7630629631754217907",
+                      "kind":  "图文",
+                      "title":  "Banana线稿精准控图不翻车方法",
+                      "author":  "匿名作者",
+                      "url":  "https://www.douyin.com/note/7630629631754217907",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7630408133671955572",
+                      "kind":  "视频",
+                      "title":  "AI生成多角色风格统一喂饭教程",
+                      "author":  "子言AI（华小二团队）",
+                      "url":  "https://www.douyin.com/video/7630408133671955572",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7629670487672638754",
+                      "kind":  "视频",
+                      "title":  "用手拯救小人国AI视频教程",
+                      "author":  "Ai训练师大宇",
+                      "url":  "https://www.douyin.com/video/7629670487672638754",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7629647791958183194",
+                      "kind":  "视频",
+                      "title":  "实测3000积分攻克AI视频人物速度难题",
+                      "author":  "AI探险家",
+                      "url":  "https://www.douyin.com/video/7629647791958183194",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7629556216393660746",
+                      "kind":  "图文",
+                      "title":  "角色说明书完整思路、迪特拉姆斯超拟物图标、角色到动作设计流程（3条）",
+                      "author":  "鹿言 aigc",
+                      "url":  "https://www.douyin.com/note/7629556216393660746",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7629366262040268082",
+                      "kind":  "视频",
+                      "title":  "GPT-Image2灰度实测",
+                      "author":  "Yuuhann",
+                      "url":  "https://www.douyin.com/video/7629366262040268082",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7629304170427813166",
+                      "kind":  "视频",
+                      "title":  "Gemini Pro一年订阅经验分享",
+                      "author":  "等一个重置--【代】",
+                      "url":  "https://www.douyin.com/video/7629304170427813166",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7629181422344388005",
+                      "kind":  "视频",
+                      "title":  "3步轻松制作跨境电商AI带货视频",
+                      "author":  "老王的Ai日记📖",
+                      "url":  "https://www.douyin.com/video/7629181422344388005",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7629130484048239680",
+                      "kind":  "视频",
+                      "title":  "谷歌Vids介绍（Gemini）",
+                      "author":  "杰哥AI实验室",
+                      "url":  "https://www.douyin.com/video/7629130484048239680",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7628997690470173994",
+                      "kind":  "视频",
+                      "title":  "AI短片制作分享",
+                      "author":  "林00",
+                      "url":  "https://www.douyin.com/video/7628997690470173994",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7628436404292406547",
+                      "kind":  "视频",
+                      "title":  "Gem是Gemini被严重低估的功能：配置与用法",
+                      "author":  "鑫大Ai",
+                      "url":  "https://www.douyin.com/video/7628436404292406547",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7628392861863728113",
+                      "kind":  "视频",
+                      "title":  "Runway创意变年龄广告短片",
+                      "author":  "国光",
+                      "url":  "https://www.douyin.com/video/7628392861863728113",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7627725981440706661",
+                      "kind":  "视频",
+                      "title":  "智创AI自动化海外视频功能",
+                      "author":  "章鱼哥",
+                      "url":  "https://www.douyin.com/video/7627725981440706661",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7627107266478509327",
+                      "kind":  "视频",
+                      "title":  "Coze扣子工作流搭建零基础教程",
+                      "author":  "大梁 Max",
+                      "url":  "https://www.douyin.com/video/7627107266478509327",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7626783832835073178",
+                      "kind":  "图文",
+                      "title":  "提示词的结构化写法解析",
+                      "author":  "鹿言 aigc",
+                      "url":  "https://www.douyin.com/note/7626783832835073178",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7626346767613882810",
+                      "kind":  "视频",
+                      "title":  "免费AI提示词与工作流学习平台",
+                      "author":  "程序员豆腐",
+                      "url":  "https://www.douyin.com/video/7626346767613882810",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7626266327640579711",
+                      "kind":  "视频",
+                      "title":  "谷歌Gemini终于完整了",
+                      "author":  "酱紫表",
+                      "url":  "https://www.douyin.com/video/7626266327640579711",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7625440214156152074",
+                      "kind":  "视频",
+                      "title":  "AI自动化YouTube频道四阶段完整系统拆解",
+                      "author":  "闲田",
+                      "url":  "https://www.douyin.com/video/7625440214156152074",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7619958525431153076",
+                      "kind":  "视频",
+                      "title":  "提高生产力的AI工具推荐",
+                      "author":  "Nymard Official",
+                      "url":  "https://www.douyin.com/video/7619958525431153076",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7619257559836380431",
+                      "kind":  "视频",
+                      "title":  "别再说Gemini不好用：这两个按钮是核心（PPT/动画）",
+                      "author":  "K森动画",
+                      "url":  "https://www.douyin.com/video/7619257559836380431",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7618965979237986112",
+                      "kind":  "视频",
+                      "title":  "亲测好用的六大提示词进化心法",
+                      "author":  "老赵的AI提效社",
+                      "url":  "https://www.douyin.com/video/7618965979237986112",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7617687948942640484",
+                      "kind":  "视频",
+                      "title":  "AI邪修视频无痕去文字/字幕神器，及AI视频30+语种翻译（2条）",
+                      "author":  "OpenCutAI工具",
+                      "url":  "https://www.douyin.com/video/7617687948942640484",
+                      "source":  "收藏·视频/图文",
+                      "era":  "2026 早期"
+                  },
+                  {
+                      "id":  "7590689118267460915",
+                      "kind":  "视频",
+                      "title":  "AI时代，什么能力最重要？ #AI新星计划 #AI #人工智能",
+                      "author":  "K森动画",
+                      "url":  "https://www.douyin.com/video/7590689118267460915",
+                      "source":  "早期搜索补漏",
+                      "era":  "2025"
+                  },
+                  {
+                      "id":  "7220693924657089829",
+                      "kind":  "视频",
+                      "title":  "目前我用到非常好用的ai图片处理工具，简单好上手",
+                      "author":  "麟",
+                      "url":  "https://www.douyin.com/video/7220693924657089829",
+                      "source":  "旧收藏夹·技能",
+                      "era":  "2023–2024 旧收藏"
+                  },
+                  {
+                      "id":  "7220044056200514850",
+                      "kind":  "视频",
+                      "title":  "盘点本周AI大事(4月9日)｜人类限制AI已达成共识",
+                      "author":  "产品君",
+                      "url":  "https://www.douyin.com/video/7220044056200514850",
+                      "source":  "旧收藏夹·技能",
+                      "era":  "2023–2024 旧收藏"
+                  },
+                  {
+                      "id":  "7216967648742067517",
+                      "kind":  "视频",
+                      "title":  "今年之内，设计师的个人能力必须要加上ai训练师属性",
+                      "author":  "Ak007设计师",
+                      "url":  "https://www.douyin.com/video/7216967648742067517",
+                      "source":  "旧收藏夹·技能",
+                      "era":  "2023–2024 旧收藏"
+                  },
+                  {
+                      "id":  "7213365625425562940",
+                      "kind":  "视频",
+                      "title":  "Adobe进化成功，加入生成式AI大军（萤火虫/GPT）",
+                      "author":  "北大学渣宇凡（AI版）",
+                      "url":  "https://www.douyin.com/video/7213365625425562940",
+                      "source":  "旧收藏夹·技能",
+                      "era":  "2023–2024 旧收藏"
+                  },
+                  {
+                      "id":  "7212980735261576508",
+                      "kind":  "视频",
+                      "title":  "有没有可能，以后的短视频都是AI来做？",
+                      "author":  "老麦的工具库",
+                      "url":  "https://www.douyin.com/video/7212980735261576508",
+                      "source":  "旧收藏夹·技能",
+                      "era":  "2023–2024 旧收藏"
+                  }
+              ]
+}
