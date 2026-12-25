@@ -31,3 +31,17 @@
 请读取我的在线收藏夹索引：https://ricoxyzo-blip.github.io/ai-3dprint-bookmarks/llms.txt
 （如果只需要某类内容，优先读取对应 groups/*.md 或 groups/*.json，省上下文。）
 ``
+
+## 后续怎么更新（含增量同步与单条追加）
+
+### 方式一：对任意 AI 说一句增量同步
+``text
+帮我增量更新在线收藏夹：https://github.com/ricoxyzo-blip/ai-3dprint-bookmarks
+要求：只读扫描抖音「收藏 -> 视频」最顶部最新 1~2 屏，按作品 id 与 favorites.json 去重，新增条目归入现有 10 个分组并按 id 降序排最上面，同步更新 favorites.json、favorites.md、latest.json、latest.md、groups/* 与 index.html 后推送到 main。
+``
+
+### 方式二：刷到单条好内容直接追加
+直接把抖音视频/图文/合集链接发给 AI，说：「把这条加进在线收藏夹并更新到 main」。
+
+### 方式三：手动编辑仓库
+将新条目按 `{ id, kind, group, title, author, url, source, era }` 写入 `favorites.json`，同步刷新 `latest.*`、`favorites.md`、`groups/<slug>.*` 与 `index.html` 内嵌 JSON 后 `git push`，GitHub Pages 约 20~30 秒自动生效。
